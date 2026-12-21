@@ -1,0 +1,24 @@
+services:
+  app:
+    build: .
+    image: nile-rag-bot:latest
+    container_name: nile-rag-bot
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - chroma_data:/app/chroma_db
+
+  ingest:
+    image: nile-rag-bot:latest
+    env_file:
+      - .env
+    volumes:
+      - chroma_data:/app/chroma_db
+    command: ["python", "ingest.py"]
+    profiles:
+      - setup
+
+volumes:
+  chroma_data:

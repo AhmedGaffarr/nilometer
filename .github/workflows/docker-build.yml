@@ -1,0 +1,25 @@
+name: Docker Build and Validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  docker-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t nile-rag-bot:latest .
+
+      - name: Validate Python dependencies
+        run: docker run --rm nile-rag-bot:latest pip check
+
+      - name: Test ChromaDB ingestion
+        run: docker run --rm nile-rag-bot:latest python ingest.py --dry-run
