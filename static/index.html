@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Nilometer — know exactly where you stand: registration, policies, prerequisites & your path to graduation, for NU CS students. An independent student project, not affiliated with Nile University." />
+<meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#0F1B2D" media="(prefers-color-scheme: dark)" />
+<title>Nilometer</title>
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Nilometer" />
+<meta property="og:description" content="Know exactly where you stand — registration, policies, prerequisites & your path to graduation, for NU CS students. Independent student project, not affiliated with Nile University." />
+<meta property="og:image" content="/static/nilometer-lockup-light.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Nilometer" />
+<meta name="twitter:description" content="Know exactly where you stand — registration, policies, prerequisites & your path to graduation, for NU CS students." />
+<meta name="twitter:image" content="/static/nilometer-lockup-light.png" />
+
+<link rel="manifest" href="/static/manifest.json" />
+<script>
+  (function() {
+    var stored = localStorage.getItem('nilometer-theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var initial = stored || (prefersDark ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', initial);
+  })();
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/static/nilometer-app-icon-32.png" />
+<link rel="icon" type="image/png" sizes="64x64" href="/static/nilometer-app-icon-64.png" />
+<link rel="apple-touch-icon" href="/static/nilometer-app-icon-192.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Manrope:wght@800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --paper: #F8FAFC;
+    --paper-raised: #FFFFFF;
+    --ink: #0F1B2D;
+    --ink-soft: #6C767F;
+    --nile: #2E90FA;
+    --nile-deep: #1B5FA8;
+    --nile-tint: #E8F2FE;
+    --sand: #E2E8F0;
+    --danger: #A33B2E;
+    --danger-tint: #F6E9E6;
+    --danger-border: #E5CFCA;
+    --radius: 14px;
+    --font: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+    --font-brand: "Manrope", "IBM Plex Sans", system-ui, sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0F1B2D;
+      --paper-raised: #16233A;
+      --ink: #F8FAFC;
+      --ink-soft: #9AA5B1;
+      --nile: #4FA3FB;
+      --nile-deep: #7CC4FD;
+      --nile-tint: #16304D;
+      --sand: #2A3B52;
+      --danger: #E5867A;
+      --danger-tint: #3A2420;
+      --danger-border: #5A332E;
+    }
+  }
+
+  /* Manual toggle overrides - win over the media query above via specificity
+     (html[data-theme] has higher specificity than :root alone), regardless
+     of which one the OS/browser currently prefers. */
+  html[data-theme="dark"] {
+    --paper: #0F1B2D;
+    --paper-raised: #16233A;
+    --ink: #F8FAFC;
+    --ink-soft: #9AA5B1;
+    --nile: #4FA3FB;
+    --nile-deep: #7CC4FD;
+    --nile-tint: #16304D;
+    --sand: #2A3B52;
+    --danger: #E5867A;
+    --danger-tint: #3A2420;
+    --danger-border: #5A332E;
+  }
+  html[data-theme="light"] {
+    --paper: #F8FAFC;
+    --paper-raised: #FFFFFF;
+    --ink: #0F1B2D;
+    --ink-soft: #6C767F;
+    --nile: #2E90FA;
+    --nile-deep: #1B5FA8;
+    --nile-tint: #E8F2FE;
+    --sand: #E2E8F0;
+    --danger: #A33B2E;
+    --danger-tint: #F6E9E6;
+    --danger-border: #E5CFCA;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body { height: 100%; height: 100dvh; }
+
+  body {
+    font-family: var(--font);
+    background: var(--paper);
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    border-bottom: 1px solid var(--sand);
+    background: var(--paper);
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+
+  .mark {
+    width: 34px; height: 34px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+  .mark svg { display: block; }
+  .mark .icon-mark-dark { display: none; }
+  html[data-theme="dark"] .mark .icon-mark-light { display: none; }
+  html[data-theme="dark"] .mark .icon-mark-dark { display: block; }
+
+  .title-block { flex: 1; }
+  .title-block h1 {
+    font-family: var(--font-brand);
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+  }
+  .title-block p {
+    font-size: 12px;
+    color: var(--ink-soft);
+  }
+
+  .new-chat-btn {
+    font-family: var(--font);
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--ink-soft);
+    background: none;
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    padding: 7px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+    transition: border-color 0.15s, color 0.15s, background 0.15s;
+  }
+  .new-chat-btn:hover, .new-chat-btn:focus-visible {
+    border-color: var(--nile);
+    color: var(--nile-deep);
+    background: var(--nile-tint);
+    outline: none;
+  }
+
+  .theme-toggle-btn {
+    width: 34px; height: 34px;
+    color: var(--ink-soft);
+    background: none;
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    transition: border-color 0.15s, color 0.15s, background 0.15s;
+  }
+  .theme-toggle-btn:hover:not(:disabled), .theme-toggle-btn:focus-visible:not(:disabled) {
+    border-color: var(--nile);
+    color: var(--nile-deep);
+    background: var(--nile-tint);
+    outline: none;
+  }
+  .theme-toggle-btn:disabled { cursor: default; opacity: 0.4; }
+  .theme-toggle-btn svg { display: block; }
+  .theme-toggle-btn .icon-moon { display: none; }
+  html[data-theme="dark"] .theme-toggle-btn .icon-sun { display: none; }
+  html[data-theme="dark"] .theme-toggle-btn .icon-moon { display: block; }
+
+  .tips-wrap { position: relative; flex-shrink: 0; }
+  .tips-panel {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    width: 300px;
+    max-width: 80vw;
+    max-height: 70vh;
+    overflow-y: auto;
+    background: var(--paper-raised);
+    border: 1px solid var(--sand);
+    border-radius: var(--radius);
+    padding: 16px;
+    box-shadow: 0 8px 28px rgba(15, 27, 45, 0.16);
+    z-index: 20;
+  }
+  .tips-panel[hidden] { display: none; }
+  .tips-item + .tips-item {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--sand);
+  }
+  .tips-q {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 4px;
+    padding-right: 18px;
+  }
+  .tips-a {
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+  .tips-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 22px; height: 22px;
+    border: none;
+    background: none;
+    color: var(--ink-soft);
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    border-radius: 6px;
+  }
+  .tips-close:hover, .tips-close:focus-visible {
+    color: var(--ink);
+    background: var(--nile-tint);
+    outline: none;
+  }
+
+  /* ---------- Chat area ---------- */
+  main {
+    flex: 1;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+  }
+
+  .thread {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 28px 16px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  /* ---------- Welcome / suggestions ---------- */
+  .welcome {
+    text-align: center;
+    padding: 40px 12px 8px;
+  }
+  .welcome h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .welcome p {
+    color: var(--ink-soft);
+    font-size: 14px;
+    max-width: 460px;
+    margin: 0 auto 24px;
+    line-height: 1.5;
+  }
+  .welcome p.unofficial-note {
+    font-size: 12px;
+    max-width: 420px;
+    margin: -14px auto 24px;
+    opacity: 0.75;
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  .chip {
+    font-family: var(--font);
+    font-size: 13px;
+    padding: 8px 14px;
+    background: var(--paper-raised);
+    border: 1px solid var(--sand);
+    border-radius: 999px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .chip:hover, .chip:focus-visible {
+    border-color: var(--nile);
+    background: var(--nile-tint);
+    outline: none;
+  }
+
+  /* ---------- Messages ---------- */
+  .msg {
+    display: flex;
+    flex-direction: column;
+    animation: rise 0.22s ease-out;
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .msg { animation: none; }
+  }
+
+  .msg.user { align-items: flex-end; }
+  .msg.bot  { align-items: flex-start; }
+
+  .bubble {
+    max-width: 85%;
+    padding: 12px 16px;
+    border-radius: var(--radius);
+    font-size: 14.5px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+  .user .bubble {
+    background: var(--nile);
+    color: #fff;
+    border-bottom-right-radius: 4px;
+  }
+  .bot .bubble {
+    background: var(--paper-raised);
+    border: 1px solid var(--sand);
+    border-bottom-left-radius: 4px;
+  }
+  .bot.error .bubble {
+    background: var(--danger-tint);
+    border-color: var(--danger-border);
+    color: var(--danger);
+  }
+
+  /* ---------- Feedback row ---------- */
+  .feedback {
+    display: flex;
+    gap: 6px;
+    margin-top: 6px;
+    padding-left: 4px;
+  }
+  .fb-btn {
+    font-family: var(--font);
+    background: none;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 4px 8px;
+    cursor: pointer;
+    font-size: 13px;
+    color: var(--ink-soft);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: color 0.15s, background 0.15s;
+  }
+  .fb-btn:hover:not(:disabled), .fb-btn:focus-visible {
+    background: var(--nile-tint);
+    color: var(--nile-deep);
+    outline: none;
+  }
+  .fb-btn:disabled { cursor: default; opacity: 0.55; }
+  .fb-btn.chosen { color: var(--nile-deep); background: var(--nile-tint); opacity: 1; }
+  .fb-thanks { font-size: 12px; color: var(--ink-soft); align-self: center; }
+
+  /* ---------- Typing indicator ---------- */
+  .typing .bubble { display: flex; gap: 5px; padding: 16px; }
+  .dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--ink-soft);
+    animation: pulse 1.1s infinite ease-in-out;
+  }
+  .dot:nth-child(2) { animation-delay: 0.15s; }
+  .dot:nth-child(3) { animation-delay: 0.3s; }
+  @keyframes pulse {
+    0%, 60%, 100% { opacity: 0.25; transform: translateY(0); }
+    30% { opacity: 1; transform: translateY(-3px); }
+  }
+
+  /* ---------- Composer ---------- */
+  .composer-wrap {
+    flex-shrink: 0;
+    border-top: 1px solid var(--sand);
+    background: var(--paper);
+    padding: 12px 16px 8px;
+  }
+  .composer {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    background: var(--paper-raised);
+    border: 1px solid var(--sand);
+    border-radius: var(--radius);
+    padding: 10px 12px;
+    transition: border-color 0.15s;
+  }
+  .composer:focus-within { border-color: var(--nile); }
+
+  textarea {
+    flex: 1;
+    font-family: var(--font);
+    font-size: 14.5px;
+    line-height: 1.5;
+    border: none;
+    resize: none;
+    background: transparent;
+    color: var(--ink);
+    max-height: 130px;
+    outline: none;
+  }
+
+  .send-btn {
+    width: 44px; height: 44px;
+    border: none;
+    border-radius: 10px;
+    background: var(--nile);
+    color: #fff;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    transition: background 0.15s;
+  }
+  .send-btn:hover:not(:disabled), .send-btn:focus-visible { background: var(--nile-deep); outline: none; }
+  .send-btn:disabled { background: var(--sand); cursor: default; }
+
+  .composer-meta {
+    max-width: 760px;
+    margin: 6px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .disclaimer {
+    font-size: 11.5px;
+    color: var(--ink-soft);
+    line-height: 1.4;
+  }
+  .char-count {
+    font-size: 11.5px;
+    color: var(--ink-soft);
+    flex-shrink: 0;
+  }
+  .char-count.warn { color: var(--danger); font-weight: 600; }
+
+  @media (max-width: 520px) {
+    .bubble { max-width: 92%; }
+    .welcome h2 { font-size: 19px; }
+    header { padding: 10px 12px; gap: 8px; }
+    .title-block p { display: none; }
+    .new-chat-btn { width: 34px; height: 34px; padding: 0; justify-content: center; }
+    .new-chat-label { display: none; }
+    .composer { padding: 8px 10px; }
+    .chip { padding: 7px 12px; font-size: 12.5px; }
+    .tips-panel {
+      position: fixed;
+      top: 60px;
+      left: 12px;
+      right: 12px;
+      width: auto;
+      max-width: none;
+      max-height: calc(100vh - 80px);
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="mark" aria-hidden="true">
+    <!-- Nilometer mark - light-bg and dark-bg variants, theme-toggled -->
+    <svg class="icon-mark-light" width="34" height="34" viewBox="0 0 48 48" fill="none">
+      <defs>
+        <linearGradient id="ngLight" x1="0" y1="1" x2="0" y2="0">
+          <stop offset="0" stop-color="#2E90FA"></stop><stop offset="1" stop-color="#7CC4FD"></stop>
+        </linearGradient>
+      </defs>
+      <g stroke="#B7BCBF" stroke-width="2.4" stroke-linecap="round">
+        <line x1="10" y1="40" x2="18" y2="40"></line>
+        <line x1="10" y1="31" x2="15" y2="31"></line>
+        <line x1="10" y1="22" x2="18" y2="22"></line>
+        <line x1="10" y1="13" x2="15" y2="13"></line>
+      </g>
+      <path d="M25 40 L34 26 L27 26 L36 12" stroke="url(#ngLight)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+      <circle cx="25" cy="40" r="3.4" fill="#6C767F"></circle>
+      <circle cx="36" cy="12" r="3.4" fill="url(#ngLight)"></circle>
+    </svg>
+    <svg class="icon-mark-dark" width="34" height="34" viewBox="0 0 48 48" fill="none">
+      <defs>
+        <linearGradient id="ngDark" x1="0" y1="1" x2="0" y2="0">
+          <stop offset="0" stop-color="#2E90FA"></stop><stop offset="1" stop-color="#7CC4FD"></stop>
+        </linearGradient>
+      </defs>
+      <g stroke="#4A5568" stroke-width="2.4" stroke-linecap="round">
+        <line x1="10" y1="40" x2="18" y2="40"></line>
+        <line x1="10" y1="31" x2="15" y2="31"></line>
+        <line x1="10" y1="22" x2="18" y2="22"></line>
+        <line x1="10" y1="13" x2="15" y2="13"></line>
+      </g>
+      <path d="M25 40 L34 26 L27 26 L36 12" stroke="url(#ngDark)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+      <circle cx="25" cy="40" r="3.4" fill="#6C767F"></circle>
+      <circle cx="36" cy="12" r="3.4" fill="url(#ngDark)"></circle>
+    </svg>
+  </div>
+  <div class="title-block">
+    <h1>Nilometer</h1>
+    <p>Know exactly where you stand — registration, policies, prerequisites &amp; your path to graduation, for NU CS students</p>
+  </div>
+  <div class="tips-wrap">
+    <button class="theme-toggle-btn" id="tipsBtn" aria-label="Tips for using this assistant" title="Tips" aria-expanded="false">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <circle cx="8" cy="8" r="6.3" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M6.1 6.2a1.9 1.9 0 1 1 2.7 1.7c-.55.3-.9.65-.9 1.3v.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        <circle cx="7.95" cy="11.7" r="0.9" fill="currentColor"/>
+      </svg>
+    </button>
+    <div class="tips-panel" id="tipsPanel" hidden>
+      <button class="tips-close" id="tipsClose" aria-label="Close tips">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="tips-item">
+        <p class="tips-q">I'm receiving unrelated responses to my question mid-conversation</p>
+        <p class="tips-a">Try regenerating the answer. If that doesn't help, start a new chat and type your question again.</p>
+      </div>
+      <div class="tips-item">
+        <p class="tips-q">Can I ask multiple questions per message?</p>
+        <p class="tips-a">Yes — but if you get unusual answers, try asking one question per message for more accuracy.</p>
+      </div>
+      <div class="tips-item">
+        <p class="tips-q">Why does it ask for my stream/track/English placement before answering?</p>
+        <p class="tips-a">It only needs this once per conversation, for questions about your personal academic plan (like remaining credit hours or course sequencing). Mention it once and it'll remember for the rest of that chat.</p>
+      </div>
+      <div class="tips-item">
+        <p class="tips-q">Will my conversation be saved if I close the tab?</p>
+        <p class="tips-a">Yes — it's saved in your browser and will still be there next time you open the page, unless you're in private/incognito mode or you click "New chat" to clear it.</p>
+      </div>
+      <div class="tips-item">
+        <p class="tips-q">I think an answer is wrong — what should I do?</p>
+        <p class="tips-a">Use the 👎 button so it gets logged, and always confirm anything related to deadlines, registration, or GPA with your advisor or the Registrar's Office.</p>
+      </div>
+    </div>
+  </div>
+  <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle dark mode" title="Light/dark mode">
+    <svg class="icon-sun" width="17" height="17" viewBox="0 0 17 17" fill="none">
+      <circle cx="8.5" cy="8.5" r="3.2" stroke="currentColor" stroke-width="1.4"/>
+      <g stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+        <line x1="8.5" y1="1" x2="8.5" y2="2.6"/>
+        <line x1="8.5" y1="14.4" x2="8.5" y2="16"/>
+        <line x1="1" y1="8.5" x2="2.6" y2="8.5"/>
+        <line x1="14.4" y1="8.5" x2="16" y2="8.5"/>
+        <line x1="3.3" y1="3.3" x2="4.4" y2="4.4"/>
+        <line x1="12.6" y1="12.6" x2="13.7" y2="13.7"/>
+        <line x1="3.3" y1="13.7" x2="4.4" y2="12.6"/>
+        <line x1="12.6" y1="4.4" x2="13.7" y2="3.3"/>
+      </g>
+    </svg>
+    <svg class="icon-moon" width="17" height="17" viewBox="0 0 17 17" fill="none">
+      <path d="M14.5 10.2A6 6 0 1 1 6.8 2.5a5 5 0 0 0 7.7 7.7Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+    </svg>
+  </button>
+  <button class="theme-toggle-btn" id="exportChat" aria-label="Export this conversation as a text file" title="Download" disabled>
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+      <path d="M8 1.5v8.2M4.8 6.8 8 10l3.2-3.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2.5 11v2a1.5 1.5 0 0 0 1.5 1.5h8a1.5 1.5 0 0 0 1.5-1.5v-2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </svg>
+  </button>
+  <button class="new-chat-btn" id="newChat" aria-label="Start a new chat">
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+      <path d="M7 2.5v9M2.5 7h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <span class="new-chat-label">New chat</span>
+  </button>
+</header>
+
+<main id="main">
+  <div class="thread" id="thread">
+    <div class="welcome" id="welcome">
+      <h2>What can I help you with?</h2>
+      <p>Ask about registration, academic policies, prerequisites, internships, Moodle, or your path to graduation — answers come only from verified university info.</p>
+      <p class="unofficial-note">Nilometer is an independent student project — not affiliated with or endorsed by Nile University.</p>
+      <div class="chips" id="chips" role="list">
+        <button class="chip" role="listitem">What's blocking me from taking Machine Intelligence?</button>
+        <button class="chip" role="listitem">Is Dean's Honors based on semester or overall GPA?</button>
+        <button class="chip" role="listitem">Do I need to apply for Incomplete if I take sick leave?</button>
+        <button class="chip" role="listitem">What's the difference between an enrollment letter and a transcript?</button>
+        <button class="chip" role="listitem">What happens if my GPA drops below 2.0?</button>
+        <button class="chip" role="listitem">How do the internship courses work?</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div class="composer-wrap">
+  <div class="composer">
+    <textarea id="input" rows="1" maxlength="500" placeholder="Ask a question…" dir="auto"
+      aria-label="Your question"></textarea>
+    <button class="send-btn" id="send" aria-label="Send question" disabled>
+      <svg width="17" height="17" viewBox="0 0 17 17" fill="none">
+        <path d="M2 8.5h12M9.5 4l4.5 4.5L9.5 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+  <div class="composer-meta">
+    <span class="disclaimer">AI assistant — it can make mistakes. Confirm important academic decisions with your advisor or the Registrar's Office.</span>
+    <span class="char-count" id="charCount">0 / 500</span>
+  </div>
+</div>
+
+<script>
+  const thread = document.getElementById("thread");
+  const main = document.getElementById("main");
+  const input = document.getElementById("input");
+  const sendBtn = document.getElementById("send");
+  const charCount = document.getElementById("charCount");
+  const welcome = document.getElementById("welcome");
+  const chips = document.getElementById("chips");
+
+  const MAX_LEN = 500;
+  const MAX_HISTORY = 12; // most recent messages sent to the backend as context
+  const STORAGE_KEY = "nile_bot_chat_v1";
+  let busy = false;
+  const history = []; // {role: "user"|"assistant", content: string}
+
+  /* ---------- local persistence (per-browser, no login/account needed) ---------- */
+  // Chats are saved only in this browser's localStorage - nothing is sent
+  // to or stored on the server tied to a person. Clearing browser data or
+  // switching devices starts a fresh chat, matching the same privacy-first
+  // approach used for the backend's anonymous logging.
+
+  function loadSavedChat() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function saveChat(savedMessages) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(savedMessages));
+    } catch (_) {
+      /* storage full or unavailable (e.g. private browsing) - fail silently,
+         chat still works for this session, it just won't persist */
+    }
+    updateExportState();
+  }
+
+  function clearSavedChat() {
+    try {
+      localStorage.removeItem(STORAGE_KEY);
+    } catch (_) { /* ignore */ }
+  }
+
+  // The full displayed conversation, persisted to localStorage after every
+  // exchange. Kept separate from `history` (above), which is capped at
+  // MAX_HISTORY and is only what gets sent to the backend as context.
+  let savedMessages = [];
+
+  /* ---------- helpers ---------- */
+
+  function scrollToBottom() {
+    main.scrollTop = main.scrollHeight;
+  }
+
+  function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function addUserMessage(text) {
+    const msg = el("div", "msg user");
+    const bubble = el("div", "bubble", text);
+    bubble.setAttribute("dir", "auto");
+    msg.appendChild(bubble);
+    thread.appendChild(msg);
+    scrollToBottom();
+  }
+
+  function addBotMessage(text, { error = false, conversationId = null, existingRating = null, question = null } = {}) {
+    const msg = el("div", "msg bot" + (error ? " error" : ""));
+    const bubble = el("div", "bubble", text);
+    bubble.setAttribute("dir", "auto");
+    msg.appendChild(bubble);
+
+    msg.appendChild(buildActionsRow(text, conversationId, existingRating, error, question, msg));
+    thread.appendChild(msg);
+    scrollToBottom();
+  }
+
+  function buildActionsRow(text, conversationId, existingRating, error, question, msgEl) {
+    const row = el("div", "feedback");
+    row.appendChild(buildCopyButton(text));
+    if (question) {
+      // Only the most recent bot message should offer regenerate - drop
+      // any regenerate button on earlier messages first, since this one
+      // is now the latest.
+      document.querySelectorAll(".regen-btn").forEach((b) => b.remove());
+      row.appendChild(buildRegenerateButton(question, msgEl));
+    }
+    if (conversationId !== null && !error) {
+      appendFeedbackButtons(row, conversationId, existingRating);
+    }
+    return row;
+  }
+
+  function buildCopyButton(text) {
+    const btn = el("button", "fb-btn");
+    btn.setAttribute("aria-label", "Copy answer to clipboard");
+    const icon = (
+      '<svg width="13" height="13" viewBox="0 0 16 16" fill="none">' +
+      '<rect x="5.5" y="5.5" width="8" height="9" rx="1.5" stroke="currentColor" stroke-width="1.3"/>' +
+      '<path d="M3.5 10.5v-7A1.5 1.5 0 0 1 5 2h6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>' +
+      "</svg>"
+    );
+    const label = el("span", null, "Copy");
+    btn.innerHTML = icon;
+    btn.appendChild(label);
+
+    btn.addEventListener("click", async () => {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+        }
+        label.textContent = "Copied!";
+        setTimeout(() => { label.textContent = "Copy"; }, 1500);
+      } catch (_) {
+        label.textContent = "Couldn't copy";
+        setTimeout(() => { label.textContent = "Copy"; }, 1500);
+      }
+    });
+
+    return btn;
+  }
+
+  function buildRegenerateButton(question, msgEl) {
+    const btn = el("button", "fb-btn regen-btn");
+    btn.setAttribute("aria-label", "Regenerate this answer");
+    const icon = (
+      '<svg width="13" height="13" viewBox="0 0 16 16" fill="none">' +
+      '<path d="M13.3 8a5.3 5.3 0 1 1-1.55-3.75M13.3 1.8v3.2h-3.2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>' +
+      "</svg>"
+    );
+    btn.innerHTML = icon;
+    btn.appendChild(el("span", null, "Regenerate"));
+    btn.addEventListener("click", () => regenerate(question, msgEl, btn));
+    return btn;
+  }
+
+  async function regenerate(question, oldMsgEl, btn) {
+    if (busy) return;
+    busy = true;
+    updateSendState();
+    btn.disabled = true;
+
+    // Drop the stale exchange this answer belongs to from history and the
+    // persisted chat - it's about to be replaced with a fresh answer to
+    // the same question. Guarded by matching content, in case something
+    // unexpected already changed the trailing entries.
+    if (
+      history.length >= 2 &&
+      history[history.length - 2].role === "user" &&
+      history[history.length - 2].content === question
+    ) {
+      history.length -= 2;
+    }
+    if (
+      savedMessages.length >= 2 &&
+      savedMessages[savedMessages.length - 2].role === "user" &&
+      savedMessages[savedMessages.length - 2].content === question
+    ) {
+      savedMessages.length -= 2;
+      saveChat(savedMessages);
+    }
+
+    oldMsgEl.remove();
+    showTyping();
+
+    try {
+      const res = await fetch("/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          question,
+          history: history.slice(-MAX_HISTORY),
+        }),
+      });
+
+      hideTyping();
+
+      if (!res.ok) {
+        let message = "Something went wrong with that request. Please try again in a moment.";
+        try {
+          const errData = await res.json();
+          if (errData && errData.answer) message = errData.answer;
+        } catch (_) {
+          /* body wasn't JSON (e.g. a proxy/gateway error page) - use the generic message */
+        }
+        addBotMessage(message, { error: true, question });
+        return;
+      }
+
+      const data = await res.json();
+      addBotMessage(data.answer, {
+        error: data.error === true,
+        conversationId: data.conversation_id,
+        question,
+      });
+
+      if (data.error !== true) {
+        history.push({ role: "user", content: question });
+        history.push({ role: "assistant", content: data.answer });
+
+        savedMessages.push({ role: "user", content: question });
+        savedMessages.push({
+          role: "assistant",
+          content: data.answer,
+          conversationId: data.conversation_id,
+          rating: null,
+        });
+        saveChat(savedMessages);
+      }
+    } catch (_) {
+      hideTyping();
+      addBotMessage(
+        "Couldn't reach the assistant. Check your connection and try again.",
+        { error: true, question }
+      );
+    } finally {
+      busy = false;
+      updateSendState();
+    }
+  }
+
+  function appendFeedbackButtons(row, conversationId, existingRating) {
+    const up = el("button", "fb-btn", "👍 Helpful");
+    const down = el("button", "fb-btn", "👎 Not helpful");
+    up.setAttribute("aria-label", "Rate this answer as helpful");
+    down.setAttribute("aria-label", "Rate this answer as not helpful");
+
+    async function vote(rating, chosenBtn) {
+      up.disabled = true;
+      down.disabled = true;
+      chosenBtn.classList.add("chosen");
+      persistRating(conversationId, rating);
+      try {
+        await fetch("/feedback", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ conversation_id: conversationId, rating }),
+        });
+        const thanks = el("span", "fb-thanks", "Thanks!");
+        row.appendChild(thanks);
+      } catch (_) {
+        /* feedback failing silently is acceptable - never block the chat */
+      }
+    }
+
+    if (existingRating) {
+      up.disabled = true;
+      down.disabled = true;
+      (existingRating === 1 ? up : down).classList.add("chosen");
+      row.appendChild(up);
+      row.appendChild(down);
+      row.appendChild(el("span", "fb-thanks", "Thanks!"));
+      return;
+    }
+
+    up.addEventListener("click", () => vote(1, up));
+    down.addEventListener("click", () => vote(-1, down));
+    row.appendChild(up);
+    row.appendChild(down);
+  }
+
+  function persistRating(conversationId, rating) {
+    const entry = savedMessages.find(
+      (m) => m.role === "assistant" && m.conversationId === conversationId
+    );
+    if (entry) {
+      entry.rating = rating;
+      saveChat(savedMessages);
+    }
+  }
+
+  function showTyping() {
+    const msg = el("div", "msg bot typing");
+    msg.id = "typing";
+    const bubble = el("div", "bubble");
+    for (let i = 0; i < 3; i++) bubble.appendChild(el("span", "dot"));
+    msg.appendChild(bubble);
+    thread.appendChild(msg);
+    scrollToBottom();
+  }
+
+  function hideTyping() {
+    const t = document.getElementById("typing");
+    if (t) t.remove();
+  }
+
+  /* ---------- send flow ---------- */
+
+  async function send(question) {
+    const q = question.trim();
+    if (!q || busy) return;
+
+    busy = true;
+    sendBtn.disabled = true;
+    if (welcome) welcome.style.display = "none";
+
+    addUserMessage(q);
+    input.value = "";
+    updateCharCount();
+    autoGrow();
+    showTyping();
+
+    try {
+      const res = await fetch("/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          question: q,
+          history: history.slice(-MAX_HISTORY),
+        }),
+      });
+
+      hideTyping();
+
+      if (!res.ok) {
+        let message = "Something went wrong with that request. Please try again in a moment.";
+        try {
+          const errData = await res.json();
+          if (errData && errData.answer) message = errData.answer;
+        } catch (_) {
+          /* body wasn't JSON (e.g. a proxy/gateway error page) - use the generic message */
+        }
+        addBotMessage(message, { error: true, question: q });
+        return;
+      }
+
+      const data = await res.json();
+      addBotMessage(data.answer, {
+        error: data.error === true,
+        conversationId: data.conversation_id,
+        question: q,
+      });
+
+      // Record the exchange only on success, so failed attempts don't
+      // pollute the history sent with future requests or get persisted.
+      if (data.error !== true) {
+        history.push({ role: "user", content: q });
+        history.push({ role: "assistant", content: data.answer });
+
+        savedMessages.push({ role: "user", content: q });
+        savedMessages.push({
+          role: "assistant",
+          content: data.answer,
+          conversationId: data.conversation_id,
+          rating: null,
+        });
+        saveChat(savedMessages);
+      }
+    } catch (_) {
+      hideTyping();
+      addBotMessage(
+        "Couldn't reach the assistant. Check your connection and try again.",
+        { error: true, question: q }
+      );
+    } finally {
+      busy = false;
+      updateSendState();
+      input.focus();
+    }
+  }
+
+  /* ---------- composer behavior ---------- */
+
+  function updateCharCount() {
+    const len = input.value.length;
+    charCount.textContent = `${len} / ${MAX_LEN}`;
+    charCount.classList.toggle("warn", len >= MAX_LEN - 40);
+  }
+
+  function updateSendState() {
+    sendBtn.disabled = busy || input.value.trim().length === 0;
+  }
+
+  function autoGrow() {
+    input.style.height = "auto";
+    input.style.height = Math.min(input.scrollHeight, 130) + "px";
+  }
+
+  input.addEventListener("input", () => {
+    updateCharCount();
+    updateSendState();
+    autoGrow();
+  });
+
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      send(input.value);
+    }
+  });
+
+  sendBtn.addEventListener("click", () => send(input.value));
+
+  chips.addEventListener("click", (e) => {
+    const chip = e.target.closest(".chip");
+    if (chip) send(chip.textContent);
+  });
+
+  /* ---------- restore a previously saved chat on page load ---------- */
+
+  function restoreChat() {
+    const saved = loadSavedChat();
+    if (!saved || saved.length === 0) return;
+
+    if (welcome) welcome.style.display = "none";
+    savedMessages = saved;
+
+    let lastUserQuestion = null;
+    for (const m of saved) {
+      if (m.role === "user") {
+        addUserMessage(m.content);
+        history.push({ role: "user", content: m.content });
+        lastUserQuestion = m.content;
+      } else {
+        addBotMessage(m.content, {
+          conversationId: m.conversationId ?? null,
+          existingRating: m.rating ?? null,
+          question: lastUserQuestion,
+        });
+        history.push({ role: "assistant", content: m.content });
+      }
+    }
+    updateExportState();
+  }
+
+  const tipsBtn = document.getElementById("tipsBtn");
+  const tipsPanel = document.getElementById("tipsPanel");
+
+  function openTips() {
+    tipsPanel.hidden = false;
+    tipsBtn.setAttribute("aria-expanded", "true");
+  }
+  function closeTips() {
+    tipsPanel.hidden = true;
+    tipsBtn.setAttribute("aria-expanded", "false");
+  }
+
+  tipsBtn.addEventListener("click", () => {
+    if (tipsPanel.hidden) openTips();
+    else closeTips();
+  });
+  document.getElementById("tipsClose").addEventListener("click", closeTips);
+  document.addEventListener("click", (e) => {
+    if (!tipsPanel.hidden && !e.target.closest(".tips-wrap")) closeTips();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !tipsPanel.hidden) closeTips();
+  });
+
+  document.getElementById("themeToggle").addEventListener("click", () => {
+    const root = document.documentElement;
+    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    localStorage.setItem("nilometer-theme", next);
+  });
+
+  document.getElementById("newChat").addEventListener("click", () => {
+    if (busy) return;
+    clearSavedChat();
+    savedMessages = [];
+    history.length = 0;
+    thread.innerHTML = "";
+    thread.appendChild(welcome);
+    welcome.style.display = "block";
+    input.value = "";
+    updateCharCount();
+    autoGrow();
+    updateExportState();
+    input.focus();
+  });
+
+  document.getElementById("exportChat").addEventListener("click", exportChat);
+
+  function updateExportState() {
+    document.getElementById("exportChat").disabled = savedMessages.length === 0;
+  }
+
+  function exportChat() {
+    if (savedMessages.length === 0) return;
+    const lines = savedMessages.map((m) =>
+      (m.role === "user" ? "You: " : "Nilometer: ") + m.content
+    );
+    const text = lines.join("\n\n");
+    const blob = new Blob([text], { type: "text/plain" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    const stamp = new Date().toISOString().slice(0, 16).replace(/[:T]/g, "-");
+    a.href = url;
+    a.download = `nilometer-chat-${stamp}.txt`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+  }
+
+  restoreChat();
+  updateCharCount();
+  updateSendState();
+  input.focus();
+</script>
+</body>
+</html>

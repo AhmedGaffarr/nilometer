@@ -1,0 +1,768 @@
+{
+  "notes": "All 8 cases fully rebuilt and verified against screenshots — every case total_credit_hours matches the sum of its 8 semesters exactly. Covers 8 suggested 4-year academic plans: Thanaweya Amma stream (Scientific Math vs Scientific Sciences) x English placement (Intensive/Normal) x Track (Big Data/Multimedia). Case 1 has a corrected course order vs. the originally provided plan (CSCI217 moved to Year 2 Spring, swapped with ENGL201) since CSCI313 and CSCI305 both require CSCI217 as a prerequisite and it must come before them.",
+  "cases": [
+    {
+      "case_number": 1,
+      "stream": "Scientific Sciences",
+      "english_placement": "Intensive (B1)",
+      "track": "Multimedia",
+      "total_credit_hours": 135,
+      "years": {
+        "year1_fall": {
+          "courses": [
+            "CSCI101",
+            "ENGL001",
+            "MATH100",
+            "CSCI102"
+          ],
+          "credit_hours": 6
+        },
+        "year1_spring": {
+          "courses": [
+            "MATH111",
+            "PHYS101C",
+            "ENGL101",
+            "CSCI112",
+            "CSCI205",
+            "HUMA102"
+          ],
+          "credit_hours": 18
+        },
+        "year2_fall": {
+          "courses": [
+            "ECEN101C",
+            "MATH112",
+            "ENGL102",
+            "MATH201",
+            "CSCI207",
+            "MATH211"
+          ],
+          "credit_hours": 19
+        },
+        "year2_spring": {
+          "courses": [
+            "MATH210",
+            "CSCI221",
+            "CSCI208",
+            "CSCI217",
+            "MATH203",
+            "HUMA101"
+          ],
+          "credit_hours": 19,
+          "note": "Corrected: CSCI217 moved here (was ENGL201), since CSCI217 must precede CSCI313 and CSCI305"
+        },
+        "year3_fall": {
+          "courses": [
+            "CSCI311",
+            "CSCI313",
+            "CSCI322",
+            "ENGL201",
+            "MATH301",
+            "HUMA103"
+          ],
+          "credit_hours": 19
+        },
+        "year3_spring": {
+          "courses": [
+            "CSCI315",
+            "CSCI305",
+            "CSCI419",
+            "ENGL202",
+            "CSCI417",
+            "CSCI451"
+          ],
+          "credit_hours": 18
+        },
+        "year4_fall": {
+          "courses": [
+            "COMM401",
+            "CSCI463",
+            "CSCI452",
+            "CSCI415",
+            "SSCI101",
+            "CSCI495"
+          ],
+          "credit_hours": 17
+        },
+        "year4_spring": {
+          "courses": [
+            "SSCI102",
+            "CSCI490",
+            "CSCI496",
+            "ELECTIVE_TECH",
+            "SSCI105",
+            "FREE_GENED_ELECTIVE",
+            "NSCI102"
+          ],
+          "credit_hours": 19
+        }
+      }
+    },
+    {
+      "case_number": 2,
+      "stream": "Scientific Sciences",
+      "english_placement": "Normal (B2 or C1)",
+      "track": "Multimedia",
+      "total_credit_hours": 138,
+      "years": {
+        "year1_fall": {
+          "courses": [
+            "CSCI101",
+            "CSCI102",
+            "ENGL101",
+            "HUMA103",
+            "MATH100",
+            "HUMA102"
+          ],
+          "credit_hours": 13
+        },
+        "year1_spring": {
+          "courses": [
+            "CSCI112",
+            "PHYS101C",
+            "ENGL102",
+            "CSCI205",
+            "HUMA101",
+            "MATH111"
+          ],
+          "credit_hours": 19
+        },
+        "year2_fall": {
+          "courses": [
+            "ECEN101C",
+            "CSCI207",
+            "ENGL201",
+            "MATH201",
+            "MATH112",
+            "MATH211"
+          ],
+          "credit_hours": 19
+        },
+        "year2_spring": {
+          "courses": [
+            "CSCI217",
+            "CSCI221",
+            "CSCI208",
+            "ENGL202",
+            "MATH203"
+          ],
+          "credit_hours": 17
+        },
+        "year3_fall": {
+          "courses": [
+            "CSCI311",
+            "CSCI313",
+            "CSCI322",
+            "NSCI102",
+            "MATH301",
+            "MATH210"
+          ],
+          "credit_hours": 19
+        },
+        "year3_spring": {
+          "courses": [
+            "CSCI315",
+            "CSCI305",
+            "CSCI419",
+            "CSCI451",
+            "CSCI417",
+            "SSCI102"
+          ],
+          "credit_hours": 18
+        },
+        "year4_fall": {
+          "courses": [
+            "COMM401",
+            "CSCI463",
+            "CSCI452",
+            "CSCI415",
+            "CSCI495",
+            "NSCI102"
+          ],
+          "credit_hours": 17
+        },
+        "year4_spring": {
+          "courses": [
+            "FREE_GENED_ELECTIVE",
+            "CSCI490",
+            "CSCI496",
+            "ELECTIVE_TECH",
+            "SSCI105",
+            "SSCI101"
+          ],
+          "credit_hours": 16
+        }
+      }
+    },
+    {
+      "case_number": 3,
+      "stream": "Scientific Math",
+      "english_placement": "Intensive (B1)",
+      "track": "Multimedia",
+      "total_credit_hours": 135,
+      "years": {
+        "year1_fall": {
+          "courses": [
+            "CSCI101",
+            "CSCI102",
+            "ENGL001",
+            "MATH111"
+          ],
+          "credit_hours": 10
+        },
+        "year1_spring": {
+          "courses": [
+            "ECEN101C",
+            "PHYS101C",
+            "ENGL101",
+            "MATH112",
+            "HUMA101",
+            "HUMA102"
+          ],
+          "credit_hours": 17
+        },
+        "year2_fall": {
+          "courses": [
+            "CSCI207",
+            "CSCI112",
+            "ENGL102",
+            "MATH201",
+            "CSCI205",
+            "MATH211"
+          ],
+          "credit_hours": 18
+        },
+        "year2_spring": {
+          "courses": [
+            "MATH210",
+            "CSCI221",
+            "CSCI208",
+            "CSCI217",
+            "MATH203"
+          ],
+          "credit_hours": 17
+        },
+        "year3_fall": {
+          "courses": [
+            "CSCI311",
+            "CSCI313",
+            "CSCI322",
+            "ENGL201",
+            "MATH301",
+            "HUMA103"
+          ],
+          "credit_hours": 19
+        },
+        "year3_spring": {
+          "courses": [
+            "CSCI315",
+            "CSCI305",
+            "CSCI419",
+            "ENGL202",
+            "CSCI417",
+            "CSCI451"
+          ],
+          "credit_hours": 18
+        },
+        "year4_fall": {
+          "courses": [
+            "COMM401",
+            "CSCI463",
+            "CSCI495",
+            "CSCI415",
+            "SSCI101",
+            "CSCI452"
+          ],
+          "credit_hours": 17
+        },
+        "year4_spring": {
+          "courses": [
+            "SSCI102",
+            "CSCI490",
+            "CSCI496",
+            "ELECTIVE_TECH",
+            "SSCI105",
+            "FREE_GENED_ELECTIVE",
+            "NSCI102"
+          ],
+          "credit_hours": 19
+        }
+      }
+    },
+    {
+      "case_number": 4,
+      "stream": "Scientific Math",
+      "english_placement": "Normal (B2 or C1)",
+      "track": "Multimedia",
+      "total_credit_hours": 138,
+      "years": {
+        "year1_fall": {
+          "courses": [
+            "CSCI101",
+            "CSCI102",
+            "ENGL101",
+            "HUMA102",
+            "MATH111",
+            "PHYS101C"
+          ],
+          "credit_hours": 18
+        },
+        "year1_spring": {
+          "courses": [
+            "CSCI112",
+            "ECEN101C",
+            "ENGL102",
+            "CSCI205",
+            "HUMA101",
+            "MATH112"
+          ],
+          "credit_hours": 18
+        },
+        "year2_fall": {
+          "courses": [
+            "HUMA103",
+            "CSCI207",
+            "ENGL201",
+            "MATH201",
+            "MATH210",
+            "MATH211"
+          ],
+          "credit_hours": 18
+        },
+        "year2_spring": {
+          "courses": [
+            "CSCI217",
+            "CSCI221",
+            "CSCI208",
+            "ENGL202",
+            "MATH203"
+          ],
+          "credit_hours": 17
+        },
+        "year3_fall": {
+          "courses": [
+            "CSCI311",
+            "CSCI313",
+            "CSCI322",
+            "NSCI102",
+            "MATH301"
+          ],
+          "credit_hours": 16
+        },
+        "year3_spring": {
+          "courses": [
+            "CSCI315",
+            "CSCI305",
+            "CSCI419",
+            "CSCI451",
+            "CSCI417",
+            "SSCI102"
+          ],
+          "credit_hours": 18
+        },
+        "year4_fall": {
+          "courses": [
+            "COMM401",
+            "CSCI463",
+            "CSCI452",
+            "CSCI415",
+            "CSCI495",
+            "NSCI102"
+          ],
+          "credit_hours": 17
+        },
+        "year4_spring": {
+          "courses": [
+            "FREE_GENED_ELECTIVE",
+            "CSCI490",
+            "CSCI496",
+            "ELECTIVE_TECH",
+            "SSCI105",
+            "SSCI101"
+          ],
+          "credit_hours": 16
+        }
+      }
+    },
+    {
+      "case_number": 5,
+      "stream": "Scientific Sciences",
+      "english_placement": "Intensive (B1)",
+      "track": "Big Data",
+      "total_credit_hours": 135,
+      "years": {
+        "year1_fall": {
+          "courses": [
+            "CSCI101",
+            "ENGL001",
+            "MATH100",
+            "CSCI102"
+          ],
+          "credit_hours": 6
+        },
+        "year1_spring": {
+          "courses": [
+            "MATH111",
+            "PHYS101C",
+            "ENGL101",
+            "CSCI112",
+            "CSCI205",
+            "HUMA102"
+          ],
+          "credit_hours": 18
+        },
+        "year2_fall": {
+          "courses": [
+            "ECEN101C",
+            "MATH112",
+            "ENGL102",
+            "MATH201",
+            "CSCI207",
+            "MATH211"
+          ],
+          "credit_hours": 19
+        },
+        "year2_spring": {
+          "courses": [
+            "MATH210",
+            "CSCI221",
+            "CSCI208",
+            "CSCI217",
+            "MATH203",
+            "HUMA101"
+          ],
+          "credit_hours": 19
+        },
+        "year3_fall": {
+          "courses": [
+            "CSCI311",
+            "CSCI313",
+            "CSCI322",
+            "ENGL201",
+            "MATH301",
+            "HUMA103"
+          ],
+          "credit_hours": 19
+        },
+        "year3_spring": {
+          "courses": [
+            "CSCI315",
+            "CSCI305",
+            "CSCI419",
+            "ENGL202",
+            "CSCI417",
+            "CSCI461"
+          ],
+          "credit_hours": 18
+        },
+        "year4_fall": {
+          "courses": [
+            "COMM401",
+            "CSCI463",
+            "CSCI495",
+            "CSCI415",
+            "SSCI101",
+            "SSCI102"
+          ],
+          "credit_hours": 17
+        },
+        "year4_spring": {
+          "courses": [
+            "CSCI467",
+            "CSCI490",
+            "CSCI496",
+            "ELECTIVE_TECH",
+            "SSCI105",
+            "FREE_GENED_ELECTIVE",
+            "NSCI102"
+          ],
+          "credit_hours": 19
+        }
+      }
+    },
+    {
+      "case_number": 6,
+      "stream": "Scientific Sciences",
+      "english_placement": "Normal (B2 or C1)",
+      "track": "Big Data",
+      "total_credit_hours": 135,
+      "years": {
+        "year1_fall": {
+          "courses": [
+            "CSCI101",
+            "CSCI102",
+            "ENGL101",
+            "HUMA103",
+            "MATH100",
+            "HUMA102"
+          ],
+          "credit_hours": 13
+        },
+        "year1_spring": {
+          "courses": [
+            "CSCI112",
+            "PHYS101C",
+            "ENGL102",
+            "CSCI205",
+            "HUMA101",
+            "MATH111"
+          ],
+          "credit_hours": 19
+        },
+        "year2_fall": {
+          "courses": [
+            "ECEN101C",
+            "CSCI207",
+            "ENGL201",
+            "MATH201",
+            "MATH112",
+            "MATH211"
+          ],
+          "credit_hours": 19
+        },
+        "year2_spring": {
+          "courses": [
+            "CSCI217",
+            "CSCI221",
+            "CSCI208",
+            "ENGL202",
+            "MATH203"
+          ],
+          "credit_hours": 17
+        },
+        "year3_fall": {
+          "courses": [
+            "CSCI311",
+            "CSCI313",
+            "CSCI322",
+            "NSCI102",
+            "MATH301",
+            "MATH210"
+          ],
+          "credit_hours": 19
+        },
+        "year3_spring": {
+          "courses": [
+            "CSCI315",
+            "CSCI305",
+            "CSCI419",
+            "CSCI461",
+            "CSCI417",
+            "SSCI102"
+          ],
+          "credit_hours": 18
+        },
+        "year4_fall": {
+          "courses": [
+            "COMM401",
+            "CSCI463",
+            "CSCI495",
+            "CSCI415",
+            "SSCI101",
+            "FREE_GENED_ELECTIVE"
+          ],
+          "credit_hours": 17
+        },
+        "year4_spring": {
+          "courses": [
+            "CSCI467",
+            "CSCI490",
+            "CSCI496",
+            "ELECTIVE_TECH",
+            "SSCI105"
+          ],
+          "credit_hours": 13
+        }
+      }
+    },
+    {
+      "case_number": 7,
+      "stream": "Scientific Math",
+      "english_placement": "Intensive (B1)",
+      "track": "Big Data",
+      "total_credit_hours": 135,
+      "years": {
+        "year1_fall": {
+          "courses": [
+            "CSCI101",
+            "CSCI102",
+            "ENGL001",
+            "MATH111"
+          ],
+          "credit_hours": 10
+        },
+        "year1_spring": {
+          "courses": [
+            "CSCI112",
+            "PHYS101C",
+            "ENGL101",
+            "MATH112",
+            "HUMA101",
+            "HUMA102"
+          ],
+          "credit_hours": 17
+        },
+        "year2_fall": {
+          "courses": [
+            "ECEN101C",
+            "CSCI207",
+            "ENGL102",
+            "MATH201",
+            "CSCI205",
+            "MATH211"
+          ],
+          "credit_hours": 18
+        },
+        "year2_spring": {
+          "courses": [
+            "MATH210",
+            "CSCI221",
+            "CSCI208",
+            "CSCI217",
+            "MATH203"
+          ],
+          "credit_hours": 17
+        },
+        "year3_fall": {
+          "courses": [
+            "CSCI311",
+            "CSCI313",
+            "CSCI322",
+            "ENGL201",
+            "MATH301",
+            "HUMA103"
+          ],
+          "credit_hours": 19
+        },
+        "year3_spring": {
+          "courses": [
+            "CSCI315",
+            "CSCI305",
+            "CSCI419",
+            "ENGL202",
+            "CSCI417",
+            "CSCI461"
+          ],
+          "credit_hours": 18
+        },
+        "year4_fall": {
+          "courses": [
+            "COMM401",
+            "CSCI463",
+            "CSCI495",
+            "CSCI415",
+            "SSCI101",
+            "SSCI102"
+          ],
+          "credit_hours": 17
+        },
+        "year4_spring": {
+          "courses": [
+            "CSCI467",
+            "CSCI490",
+            "CSCI496",
+            "ELECTIVE_TECH",
+            "SSCI105",
+            "FREE_GENED_ELECTIVE",
+            "NSCI102"
+          ],
+          "credit_hours": 19
+        }
+      }
+    },
+    {
+      "case_number": 8,
+      "stream": "Scientific Math",
+      "english_placement": "Normal (B2 or C1)",
+      "track": "Big Data",
+      "total_credit_hours": 135,
+      "years": {
+        "year1_fall": {
+          "courses": [
+            "CSCI101",
+            "CSCI102",
+            "ENGL101",
+            "HUMA102",
+            "MATH111",
+            "PHYS101C"
+          ],
+          "credit_hours": 18
+        },
+        "year1_spring": {
+          "courses": [
+            "CSCI112",
+            "ECEN101C",
+            "ENGL102",
+            "CSCI205",
+            "HUMA101",
+            "MATH112"
+          ],
+          "credit_hours": 18
+        },
+        "year2_fall": {
+          "courses": [
+            "HUMA103",
+            "CSCI207",
+            "ENGL201",
+            "MATH201",
+            "MATH210",
+            "MATH211"
+          ],
+          "credit_hours": 18
+        },
+        "year2_spring": {
+          "courses": [
+            "CSCI217",
+            "CSCI221",
+            "CSCI208",
+            "ENGL202",
+            "MATH203"
+          ],
+          "credit_hours": 17
+        },
+        "year3_fall": {
+          "courses": [
+            "CSCI311",
+            "CSCI313",
+            "CSCI322",
+            "NSCI102",
+            "MATH301"
+          ],
+          "credit_hours": 16
+        },
+        "year3_spring": {
+          "courses": [
+            "CSCI315",
+            "CSCI305",
+            "CSCI419",
+            "CSCI461",
+            "CSCI417",
+            "SSCI102"
+          ],
+          "credit_hours": 18
+        },
+        "year4_fall": {
+          "courses": [
+            "COMM401",
+            "CSCI463",
+            "CSCI495",
+            "CSCI415",
+            "SSCI101",
+            "FREE_GENED_ELECTIVE"
+          ],
+          "credit_hours": 17
+        },
+        "year4_spring": {
+          "courses": [
+            "CSCI467",
+            "CSCI490",
+            "CSCI496",
+            "ELECTIVE_TECH",
+            "SSCI105"
+          ],
+          "credit_hours": 13
+        }
+      }
+    }
+  ]
+}

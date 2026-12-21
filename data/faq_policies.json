@@ -1,0 +1,641 @@
+{
+  "notes": "Student-facing FAQ and procedural guidance for currently enrolled Nile University CS students. Distinct from course prerequisite data. Some answers reference amounts/deadlines that change over time (fees, GPA thresholds, calendar dates) - bot should encourage confirming current values on the portal/with registrar where noted. IMPORTANT: specific calendar dates (withdrawal deadlines, exam periods, grade submission deadlines, etc.) are intentionally NOT stored here since they change every semester - the bot should always direct students to check the live NU Calendar (visible on the Students Portal home page) rather than stating a specific date from training data.",
+  "faqs": [
+    {
+      "id": "howto_register_courses",
+      "category": "registration",
+      "question": "How to register for courses",
+      "answer": "Open the Gmail used to apply to the university and find the official university email with your credentials. Under the User Information section of that email you'll find your login credentials and under the Student Services section you'll find two portal URLs (Student Portal and Self-Service/Course Registration). Log into the Self-Service/Course Registration portal (PowerCampus Self-Service). Go to Registration (top-left menu) then Courses - searching for and registering courses only works during the official open registration period for that term (e.g. summer registration must be open to search summer courses). Add each required course manually, but confirm your course list with your academic advisor first to avoid schedule rejection. Important tip: when a course has Lecture/Tutorial/Lab sections, keep the same section number across all of them (e.g. Lecture 2, Tutorial 2a, Lab 2a - not mixed numbers). Add all courses to cart and click Register. Course status colors in My Schedule: yellow/gold = In Cart (not yet submitted), blue = Pending (submitted, awaiting instructor approval), green = Registered (approved), red = Denied."
+    },
+    {
+      "id": "howto_fix_mistake_or_drop_course",
+      "category": "registration",
+      "question": "What if I registered for a course by mistake, or want to drop a course after being enrolled",
+      "answer": "If a course is still In Cart (yellow) You can simply remove it by clicking remove button in cart or Pending (blue) and you registered it by mistake, you cannot remove it once submitted - if Pending, you must wait for your advisor to reject the schedule, then redo it correctly. Best practice: proactively email your advisor or visit during their office hours. If the course is already Registered (green) and you want to drop it, you can only drop after approval, not while pending. To drop: go through the same registration navigation, select the specific course (the lecture component), scroll down, and click Drop. The add/drop window is approximately 2 weeks from the start of classes in most semesters, but always confirm the exact date on the official academic calendar or with your advisor. If you drop within this window, you are not charged for that course's fees."
+    },
+    {
+      "id": "policy_registration_error_common_causes",
+      "category": "registration",
+      "question": "I'm getting an error message while trying to register for courses, what does it mean",
+      "answer": "First, read the exact error message, since it points to the specific issue. That said, there are two very common causes: 1) You registered late and one or more courses in your cart are now out of seats in that section (Lecture/Lab/Tutorial) - try selecting new sections, making sure the Lecture/Lab/Tutorial section numbers all match each other (e.g. Lec 1, Lab 1a, Tut 1a). 2) You selected mismatched sections across Lecture/Lab/Tutorial - double check that the section numbers you're trying to register all correspond to each other (e.g. Lec 3, Lab 3b, Tut 3b), not mixed numbers."
+    },
+    {
+      "id": "selfservice_portal_overview",
+      "category": "portal_navigation",
+      "question": "How to use the Self-Service portal (grades, schedule, finances, etc.)",
+      "answer": "After logging in, the top nav bar has 7 sections plus a shopping cart, profile, and menu icon. 1) Registration (hover to expand): Courses (register), My Schedule (view schedule status - pending/rejected/accepted - and room/time/day during the semester), Academic Plan (completed vs remaining requirements), Extra Curricular Activities (clubs/activities signup). 2) Grades: hover to Grades Report, view grades per semester, print/download a soft PDF transcript copy. 3) Finances (hover, 4 subsections): Services (BUS Services, Graduation Services, Campus Services, Official Documents Services - most require a form via NU Portal) and Pay Online Fawry (tuition payment). 4-7) Classes, Admissions, Search, Change Password - lower priority/self-explanatory."
+    },
+    {
+      "id": "howto_find_service_fees",
+      "category": "finances",
+      "question": "How to find fees for bus, graduation, campus, or official documents services",
+      "answer": "Under Finances then Services you'll find categorized services you can add, each requiring the relevant form via the NU Portal: BUS Services (transportation by route/area), Graduation Services (Caps & Gowns, Graduation Clearance), Campus Services (Extra Parking, Extra ID, Locker Fees, Military Service Course Fee, Parking Fees, Re-Admission Fees, Program Withdrawal Fees), and Official Documents Services (Official Enrollment Fee, Official Transcript Fee). To check the current price for any of these, log into Self-Service, go to Finances then Services, and the exact current amount is listed next to each item - always check the portal directly since prices can change, rather than relying on a fixed number. Note: this does NOT cover tuition - tuition fees are found separately under Finances then Pay Online Fawry."
+    },
+    {
+      "id": "policy_what_is_sick_leave",
+      "category": "academic_policy",
+      "question": "What is a sick leave, and does applying for sick leave mean I have to apply for Incomplete course status",
+      "answer": "A sick leave is an authorized absence from classes or exams due to medical reasons, submitted and accepted through the Sick Leave Request form (see 'howto_request_sick_leave_form'). IMPORTANT - applying for sick leave does NOT by itself mean you have to apply for Incomplete course status. These are two separate things: sick leave is the medical documentation/excuse itself, while Incomplete course status is a specific academic status you apply for ONLY when a circumstance (a missed final exam due to sick leave, or another official circumstance) makes you unable to complete the course - see 'policy_sick_leave_missed_final' and 'howto_incomplete_course_request' for that specific case. A student can have an accepted sick leave for missing some classes, or even a quiz/midterm (see 'policy_makeup_exam' for the makeup-exam route in that case) without ever needing to apply for Incomplete course status at all - the sick leave document is used to SUPPORT an Incomplete course request when one is actually needed, not to automatically trigger one."
+    },
+    {
+      "id": "howto_pay_tuition",
+      "category": "finances",
+      "question": "How to view or check my tuition fees, and how to pay tuition fees",
+      "answer": "Tuition is separate from the Services fees (bus/graduation/campus/document fees) - it's found under Finances then Pay Online Fawry, not under Finances then Services. You'll receive an official email on your university Outlook email with the tuition payment window (start date and deadline). Log in, go to Finances then Pay Online Fawry, select the semester (usually one option plus SU fees) - the exact current tuition amount is shown there once you select the semester, even before you pay. To pay, click the semester fees, then choose one of 3 payment methods: 1) Pay by card at the Fawry booth in person - tell the employee, they issue a Fawry code, you pay with that code (lower fees). 2) Pay online from home by credit/debit card, same as any online payment (extra fees apply). 3) Pay cash at the Fawry booth in person, same process as the card option but with cash (lower fees). Paying in person at the university's Fawry booth is generally preferable (lower fees, and an employee is there to help if anything goes wrong). If you're having trouble paying tuition and SU fees together, you can pay them separately, one at a time, following the same steps for each."
+    },
+    {
+      "id": "howto_apply_documents",
+      "category": "document_requests",
+      "question": "How to apply for Enrollment Letter, Completion of Requirements, Graduation Certificate, Transcript, Medium of Instruction, Equivalence, or Application for Graduation",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. This time use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests, plus a 'File directory' link and an 'NU Calendar' section (which shows a live countdown to Semester Examinations and a list of Upcoming Academic Events - useful for checking exam timing at a glance). Clicking Document Requests opens the 'Documents Portal' (a Power Apps application) showing: New Document (Request), My History (past requests), Payment, and Shortcuts (Feedback, Enrollment, Contacts). Click New Document, then choose the specific service you need from the list: Transcript, Enrollment, Graduation Certificate, Completion of Requirements, Medium of Instruction, or Equivalence (Application For Graduation also appears in this list). Fill in the required fields for that request. If unclear, visit the Registrar's Office directly, or use the Contacts shortcut within the Documents Portal to email the Registrar or IT Support directly."
+    },
+    {
+      "id": "definition_enrollment_letter",
+      "category": "document_requests",
+      "question": "What is an Enrollment Letter",
+      "answer": "An Enrollment Letter is an official document issued by Nile University that confirms you are currently enrolled as a student. It serves as proof of your enrollment and may include information such as your academic program, enrollment status, and expected graduation date. Students often use it when applying for visas, internships, scholarships, bank services, or whenever an organization requires official proof of enrollment. This is different from a Transcript, which lists your actual courses/grades/GPA rather than just confirming enrollment status - see 'definition_transcript'."
+    },
+    {
+      "id": "definition_completion_of_requirements",
+      "category": "document_requests",
+      "question": "What is a Completion of Requirements letter",
+      "answer": "A Completion of Requirements letter is an official document issued by Nile University confirming that a student has successfully fulfilled all the academic requirements for their degree or program. While the degree may not have been officially awarded yet, the letter verifies that all graduation requirements have been completed."
+    },
+    {
+      "id": "definition_graduation_certificate",
+      "category": "document_requests",
+      "question": "What is a Graduation Certificate",
+      "answer": "A Graduation Certificate is an official document issued by Nile University that confirms a student has successfully completed all degree requirements and has officially graduated. It serves as formal proof that the degree has been awarded and typically includes the graduate's name, the degree earned, and the date of graduation."
+    },
+    {
+      "id": "definition_transcript",
+      "category": "document_requests",
+      "question": "What is a Transcript",
+      "answer": "A Transcript is an official academic record issued by Nile University that lists the courses a student has taken, the grades earned, the credit hours completed, and the cumulative GPA (CGPA), if applicable. It provides a comprehensive summary of the student's academic performance throughout their studies. This is different from an Enrollment Letter, which only confirms current enrollment status rather than listing courses/grades/GPA - see 'definition_enrollment_letter'."
+    },
+    {
+      "id": "definition_medium_of_instruction",
+      "category": "document_requests",
+      "question": "What is a Medium of Instruction letter",
+      "answer": "A Medium of Instruction letter is an official document issued by Nile University that confirms the language used to teach and assess a student's academic program. It certifies that the student's courses were conducted in a specific language, such as English."
+    },
+    {
+      "id": "definition_equivalence",
+      "category": "document_requests",
+      "question": "What is Equivalence (document)",
+      "answer": "An Equivalence document is an official document that confirms a degree or academic qualification is recognized as equivalent to a corresponding degree within a specific country's education system or by a particular authority. It is used to verify that the qualification meets the required academic standards for further education, employment, or professional licensing."
+    },
+    {
+      "id": "definition_application_for_graduation",
+      "category": "document_requests",
+      "question": "What is an Application for Graduation",
+      "answer": "A Graduation Application is the formal request submitted by a student to Nile University to be considered for graduation after completing, or expecting to complete, all degree requirements. Submitting a graduation application allows the university to review the student's academic record, verify eligibility for graduation, and begin the graduation clearance and degree-awarding process."
+    },
+    {
+      "id": "howto_pay_document_request_fee",
+      "category": "document_requests",
+      "question": "How do I pay for a document request (e.g. Enrollment Letter, Transcript) - can I pay by credit card",
+      "answer": "This is a separate process from paying tuition (which uses Pay Online Fawry inside Self-Service). After you submit a document request (e.g. Enrollment Letter) through the Documents Portal, you'll receive an email on your university Outlook account containing a Fawry Reference Number. You then take that reference number to any Fawry outlet - the one inside the university is recommended for convenience. Give the reference number to the Fawry employee, and they'll continue the payment steps with you directly. You can pay with a credit/debit card or in cash at that point, following the employee's direction - it isn't something you complete yourself online in advance by card."
+    },
+    {
+      "id": "official_contact_emails",
+      "category": "procedural",
+      "question": "What are the official contact emails for the Registrar's Office and IT Support",
+      "answer": "Undergraduate Registrar Office: ugregistrar@nu.edu.eg. Postgraduate Registrar Office: pgregistrar@nu.edu.eg. IT Support (for IT technical inquiries): itsupport@nu.edu.eg. Financial inquiries (tuition/payment issues on the Pay Online Fawry page): financialinquiries@nu.edu.eg. These are found under Contacts in the Documents Portal (accessible via the Students Portal), each with a direct 'Send Email' option, except the financial inquiries email which appears directly on the Pay Online Fawry page."
+    },
+    {
+      "id": "howto_academic_requests",
+      "category": "academic_requests",
+      "question": "How to submit Academic Requests (Re-admission, Change of Program, Course/Semester Withdrawal, Course Incomplete, EAS Bylaws Transfer, EAS Grievance, EAS Minor, Clearance, Petition)",
+      "answer": "Same login process as document requests (Student Portal, log in, click Students Portal icon), but click Academic Requests instead of Document Requests. Each request type opens its own form: Re-admission Request, Change of Program Request, Course Withdrawal Request (only open during the official Withdrawal period on the NU Calendar), Semester Withdrawal Request (only open during the semester Withdrawal period), Course Incomplete Request (time-restricted), EAS Bylaws Transfer Request, EAS Undergraduate Grievance Request, EAS Graduate Grievance Request, EAS Adding a Minor Request, Clearance Request, and Petition. Always check whether a time-restricted request is currently open based on the NU Calendar before assuming the form is accessible."
+    },
+    {
+      "id": "definition_readmission",
+      "category": "academic_requests",
+      "question": "What is Re-admission",
+      "answer": "Re-admission is the process through which a former Nile University student who is no longer actively enrolled requests to return and continue their studies. Students may need to apply for re-admission if they have withdrawn, taken an approved leave, or have been inactive for a period, subject to the university's academic policies and approval."
+    },
+    {
+      "id": "definition_change_of_program",
+      "category": "academic_requests",
+      "question": "What is a Change of Program",
+      "answer": "A Change of Program is the process through which a student requests to transfer from their current academic program to another program offered by Nile University. The request is subject to the university's academic policies, eligibility requirements, and approval by the relevant departments."
+    },
+    {
+      "id": "definition_clearance",
+      "category": "academic_requests",
+      "question": "What is Clearance",
+      "answer": "Clearance is the process of confirming that a student has fulfilled all academic, administrative, and financial obligations to Nile University. Clearance is often required before graduation, receiving official documents, or completing other university procedures."
+    },
+    {
+      "id": "definition_petition",
+      "category": "academic_requests",
+      "question": "What is a Petition",
+      "answer": "A Petition is a formal request submitted by a student asking the university to make an exception to, or reconsider, an academic or administrative policy based on specific circumstances. Petitions are reviewed by the appropriate university authority, and approval is not guaranteed."
+    },
+    {
+      "id": "howto_incomplete_course_request",
+      "category": "academic_requests",
+      "question": "Where do I find the Incomplete course request form, and when would I use it (e.g. missed final exam due to sick leave)",
+      "answer": "The Incomplete course status is most commonly used when you miss a final exam due to an accepted sick leave or other official emergency (see the sick leave policy for that specific case). To submit the request: open the Gmail used to apply to the university, find the official email with your credentials, and use the Student Portal URL (not Self-Service/Course Registration). Log in and click the Students Portal icon - the landing page shows 3 tiles (Document Requests, Academic Requests, Non-Academic Requests). Click Academic Requests, then choose Course Incomplete Request. This request is time-restricted, so check the NU Calendar to confirm the window is currently open before assuming the form is accessible. Fill in the required fields, including your supporting documentation (e.g. the accepted sick leave document)."
+    },
+    {
+      "id": "howto_nonacademic_requests",
+      "category": "non_academic_requests",
+      "question": "How to submit Non-Academic Requests (Government Employee Discount, Petition, Financial Aid, Sick Leave, Absence Excuse, Internships, Parent Visit)",
+      "answer": "Same login process as document/academic requests, but click Non-Academic Requests instead. Each opens its own form: Government Employee Discount Application, Petition, Financial Aid Request, Sick Leave Request, Absence Excuse Request, Internships Request, and Parent Visit Request. Forms are a mix of Microsoft Forms, Laserfiche, and SharePoint links depending on the request type."
+    },
+    {
+      "id": "definition_government_employee_discount",
+      "category": "non_academic_requests",
+      "question": "What is a Government Employee Discount",
+      "answer": "A Government Employee Discount is a tuition discount or financial benefit offered by Nile University to eligible students who meet the university's criteria for government employee benefits. Eligibility, required documentation, and the discount amount are determined according to the university's policies."
+    },
+    {
+      "id": "definition_absence_excuse",
+      "category": "non_academic_requests",
+      "question": "What is an Absence Excuse",
+      "answer": "An Absence Excuse is a request submitted by a student to have an absence from classes, examinations, or university activities reviewed and considered for an approved reason. Supporting documentation may be required, and acceptance is subject to the university's attendance policies."
+    },
+    {
+      "id": "definition_parent_visit",
+      "category": "non_academic_requests",
+      "question": "What is a Parent Visit request",
+      "answer": "A Parent Visit request allows a student's parent or guardian to visit the Nile University campus. The request helps the university arrange and manage campus access in accordance with its visitor policies and security procedures."
+    },
+    {
+      "id": "policy_track_selection",
+      "category": "academic_policy",
+      "question": "How and when do I choose my CS track (Big Data, Multimedia, General), and what about the AI or Biomedical tracks",
+      "answer": "For the standard CS program (ITCS), students take shared foundational courses together and declare their track (Big Data, Multimedia, or General) by filling out a form around the end of the second semester of second year - the chosen track then starts in third year. AI and Biomedical are separate, standalone tracks that are NOT selected this way - students apply directly to those specific tracks from day one (at admission), rather than choosing them later alongside Big Data/Multimedia/General. This assistant currently has detailed course/prerequisite data only for Big Data and Multimedia tracks (General track data is present but incomplete), and does not yet have data for the AI or Biomedical tracks - for questions about those two tracks, direct the student to their academic advisor or the registrar."
+    },
+    {
+      "id": "policy_bigdata_vs_multimedia",
+      "category": "academic_policy",
+      "question": "What's the difference between the Big Data track and the Multimedia track",
+      "answer": "The two tracks are identical in every course EXCEPT a specific set of 3rd/4th-year specialization electives - all other courses (core CS/math/English/humanities, most of 3rd year, all graduation requirements) are exactly the same regardless of which you pick. The tracks only genuinely diverge starting 3rd year. Big Data track electives (6 courses, all data/analytics-focused): CSCI461 Introduction to Big Data, CSCI462 Computational Intelligence, CSCI464 Numerical Methods & Math Precision, CSCI465 Introduction to Parallel Computing, CSCI467 Data Mining Analytics, CSCI469 Selected Topics in Big Data-Data Science. Multimedia track electives (7 courses, all graphics/visual/interactive-focused): CSCI451 Digital Image Processing, CSCI452 3D Computer Graphics Visualization, CSCI455 Computer Vision Systems, CSCI456 Interactive Multimedia Systems, CSCI457 Mixed Augmented Reality, CSCI458 Serious Computer Games, CSCI459 Selected Topics in Media Informatics. In plain terms: Big Data leans toward data science/analytics (working with large datasets, statistical/computational methods, distributed computing), while Multimedia leans toward visual/interactive computing (image/video processing, 3D graphics, computer vision, AR, game development). Note: this is based on course titles/credit hours from the catalog data only - for syllabus-level detail (what's actually taught, workload, how math-heavy vs. design-heavy each is), confirm with your academic advisor or students who've taken them."
+    },
+    {
+      "id": "policy_retake_course",
+      "category": "academic_policy",
+      "question": "How many times can I retake a course, and what grade cap applies when retaking a passed or failed course",
+      "answer": "You can retake a course a maximum of 5 times. If you already passed and are retaking for a better grade, there is no limit on the grade you can achieve (A+, A, A-, etc.). If you previously failed and are retaking, the highest grade achievable on the retake is a B+."
+    },
+    {
+      "id": "policy_min_gpa_graduate",
+      "category": "academic_policy",
+      "question": "What is the minimum GPA required to graduate",
+      "answer": "2.0 cumulative/overall GPA (not semester GPA - see the Dean's Honors FAQ for a policy that IS calculated per semester)."
+    },
+    {
+      "id": "policy_low_gpa_course_load",
+      "category": "academic_policy",
+      "question": "If my overall GPA is under 2.0, how many credit hours can I take",
+      "answer": "14 credit hours (half load)."
+    },
+    {
+      "id": "policy_summer_max_credits",
+      "category": "academic_policy",
+      "question": "What is the maximum credit hours I can take during summer",
+      "answer": "9 credit hours. Available courses differ each summer, so check what's actually offered before planning."
+    },
+    {
+      "id": "policy_self_study_evaluation",
+      "category": "academic_policy",
+      "question": "If I take a course as self-study, what should I know about grading",
+      "answer": "When registering a course as self-study, you organize the grade evaluation method directly with your instructor. In most cases this is structured as 50% project and 50% final exam, but the exact split is agreed with the instructor."
+    },
+    {
+      "id": "policy_what_is_self_study",
+      "category": "academic_policy",
+      "question": "What is self-study and how do I apply for it",
+      "answer": "Self-study means taking a course independently, without attending on-campus lectures, tutorials, or labs. You receive the needed study materials and study on your own; grading is arranged directly with the course instructor. Steps to apply: 1) Discuss the course with your academic advisor. 2) Register through PowerCampus. 3) Obtain the adviser's final approval. 4) Complete registration before the academic-calendar deadline."
+    },
+    {
+      "id": "policy_account_on_hold",
+      "category": "finances",
+      "question": "My account is on hold, what should I do",
+      "answer": "First check whether you haven't paid your semester fees or SU fees. If you're sure those are paid, contact the Registrar's Office to identify the actual issue."
+    },
+    {
+      "id": "policy_gpa_scholarship_merit",
+      "category": "financial_aid",
+      "question": "What GPA is needed for merit-based scholarship discounts",
+      "answer": "Based on overall GPA: 4.0 gets a full scholarship (100%). 3.9 and above gets 50%. 3.8 and above gets 40%. 3.5 and above gets 20%. (Confirm current thresholds with Student Services, as these can be updated.)"
+    },
+    {
+      "id": "policy_deans_honors",
+      "category": "academic_policy",
+      "question": "What GPA is needed for the Dean's Honors certificate, and when can I get it",
+      "answer": "Calculated per semester, and only available to students who are Junior standing or above (third year, first semester, and beyond). Requires a semester GPA of 3.8 or above, AND the student must be registered for MORE THAN 15 credit hours in that semester (not 12 - do not substitute a generic 'full-time enrollment' threshold from general university knowledge; this specific figure is 15+, per this university's own policy)."
+    },
+    {
+      "id": "policy_sick_leave_missed_final",
+      "category": "academic_policy",
+      "question": "I had a sick leave and missed the final exam, what do I do",
+      "answer": "Apply for an Incomplete course status and submit the officially accepted sick leave document to support the request."
+    },
+    {
+      "id": "policy_internship_courses",
+      "category": "internship",
+      "question": "How to complete the internship courses (COMM401 and CSCI490), steps to register",
+      "answer": "There are two internship courses, COMM401 and CSCI490. They differ in EXACTLY ONE thing: the required hours (COMM401 requires 120+ hours, CSCI490 requires 80+ hours). Every other aspect is completely identical between the two - same 4 valid pathways (Industrial Training, Research Internship, Freelancing, External Courses; see 'internship_valid_pathways'), same 3-phase process (see 'internship_process_detailed'), same 60-credit-hour eligibility to register, same evaluation/presentation format (see 'internship_presentation_guidelines'). If asked whether the two courses differ in anything besides hours, the correct answer is no - do not describe or invent any other distinction between them. You can register for either course after passing 60 credit hours. The internship is completed across 3 phases: Phase 1 (secure an internship, submit and get approval on the Initial Internship Request Form), Phase 2 (register the course, complete the internship, submit and get approval on the final documents), Phase 3 (present at an evaluation, receive your final grade). Note: the 'Internships Request' form found under Non-Academic Requests on the Student Portal is a separate, optional step - it's used to ask the university to recommend/suggest an internship in your desired field, rather than securing one yourself. Most students don't actually use it, since they typically secure their own internship instead (see 'internship_valid_pathways'). It is distinct from the Initial Internship Request Form described in the process above. Always follow up by email with the instructor responsible for internships for the most current guidance, since exact windows and requirements can shift by term."
+    },
+    {
+      "id": "policy_internship_courses_both_required",
+      "category": "internship",
+      "question": "Do I need to complete both COMM401 and CSCI490 to graduate, or just one of them - are they alternatives to each other",
+      "answer": "You need to complete BOTH COMM401 (3 credit hours) and CSCI490 (2 credit hours) to graduate - they are not alternatives to each other, and completing only one does not satisfy the requirement. Per the official graduation requirements breakdown, internships (COMM401 + CSCI490 combined) make up 5 of the 135 total credit hours required to graduate. Note: COMM401 and CSCI490 are a separate, independent graduation requirement (category: Capstone) - they are not specifically tied to or required by Senior Project I (CSCI495) or Senior Project II (CSCI496), even though they're often taken in nearby semesters. See 'policy_csci495_eligibility' for CSCI495's own (unrelated) requirements."
+    },
+    {
+      "id": "internship_valid_pathways",
+      "category": "internship",
+      "question": "What counts as a valid internship for COMM401/CSCI490 - Industrial Training, Research Internship, Freelancing, or External Courses",
+      "answer": "There are 4 valid pathways: 1) INDUSTRIAL TRAINING - introduces students to a real industrial/professional environment under supervision of an industrial staff member, engaging with phases of the industrial-product lifecycle. Requires approximately 4 weeks full-time (5 days/week) or 8 weeks part-time, during non-lecture periods. The exact hour total depends on which course you're registering for: 120+ hours for COMM401, 80+ hours for CSCI490 (see 'policy_internship_courses' - do not apply COMM401's 120+ hour figure to CSCI490 or vice versa). 2) RESEARCH INTERNSHIP - introduces students to the academic research process under a faculty supervisor, simulating a real research environment (literature review, tools/methodology training, data collection/experiments/model work, progress meetings, and a final report/presentation/artifact). Same 4 weeks full-time or 8 weeks part-time requirement, and the same course-specific hour total as Industrial Training (120+ for COMM401, 80+ for CSCI490). IMPORTANT: if the research internship is meant to relate to your graduation project, it's only valid if conducted and discussed during the summer before Grad 1 starts - any research internship started or completed after Grad 1 has already begun will NOT be accepted or counted. 3) FREELANCING-BASED INTERNSHIP - work completed through a recognized, verifiable platform (e.g. Upwork, Freelancer, Fiverr), simulating the IT lifecycle. Requires approximately 4 weeks' worth of work (5 days/week), totaling no less than 120 hours REGARDLESS of which course (COMM401 or CSCI490) this is used for - this 120-hour figure is specific to the freelancing pathway only and should not be confused with COMM401's separate 120+ hour Industrial/Research Training figure above, even though the numbers happen to coincide. The freelance work must be technically and academically relevant to your program - simple/low-effort tasks like repetitive data entry will NOT be accepted. 4) EXTERNAL COURSES ENROLLMENT - if you can't secure an industrial training or research internship, you may enroll in external study-related courses (e.g. Coursera) instead. Total required hours vary by program/course - you may combine one or multiple courses to reach the total. A certificate of completion must be submitted as proof of enrollment and successful completion."
+    },
+    {
+      "id": "internship_process_detailed",
+      "category": "internship",
+      "question": "What is the detailed step-by-step process for completing an internship course, phase by phase",
+      "answer": "PHASE 1 - Preparation & Approval: Step 1) Secure a suitable internship (Industrial Training, Research Internship, External Online Course, or Freelancing via a reputable platform). Step 2) Submit the Initial Internship Request Form - this can be submitted before the semester begins or during the first three weeks of the semester in which you plan to register for the internship course. For Industrial Internships, you need your supervisor's signature and stamp. For Research Internships, you must first get approval from your research supervisor, after which the request is forwarded to the committee. For other internship types, only committee approval is required (no supervisor signature needed). All requests go through the designated submission portal. Step 3) Committee Review - if approved, move to Phase 2; if not, follow the rejection comments, revise, and resubmit. Important: no student is allowed to submit reports or proceed to presentation without prior approval of the Initial Internship Request. PHASE 2 - Training & Documentation: Step 4) Once approved, officially register the internship course - this must happen the same semester or immediately after, since delaying registration will invalidate the internship. Step 5) Complete the internship (4-8 weeks), staying actively engaged with your assigned tasks. Step 6) Prepare & submit the Final Student Internship Report plus any additional documents required for your specific internship type (e.g. Supervisor Evaluation, course certificates, platform logs), via the final submission portal. Step 7) Report Review - if approved, you move to evaluation; if not, complete the missing documents and resubmit through the same link. Once everything is approved you're notified by email and assigned a discussion/evaluation slot. PHASE 3 - Final Evaluation: Step 8) Internship Evaluation - only students with an approved Initial Internship Request may present. You present your internship outcomes to a faculty committee, covering tasks performed (with snapshots), key results/outcomes, code samples if applicable, and skills learned/contributions made. Evaluation is based on both your submitted documents and this presentation (see 'internship_presentation_guidelines' for format details). Step 9) Grade Submission - based on your report and presentation, a final grade is assigned and submitted officially."
+    },
+    {
+      "id": "internship_presentation_guidelines",
+      "category": "internship",
+      "question": "What should the internship evaluation presentation include, and how long is it",
+      "answer": "You get a 5-7 minute time slot to present your internship experience to the evaluation committee. The presentation should include (not necessarily limited to): a screenshot of your approved request form, a brief introduction to the internship and host organization/project, your internship objectives (the main goals of your internship), the methods/tools/technologies/approaches you followed, a description of your main tasks and responsibilities, the results achieved (what you accomplished or delivered), lessons learned (skills, knowledge, or experience gained - including a reflection on how the internship contributed to your professional and academic growth), evidence of applying academic knowledge in practical contexts, highlights of challenges faced and how they were addressed, samples of your actual work and screenshots of your code/implementations/internship activities whenever possible (this one is a must), and optionally any future goals or insights inspired by the experience. The purpose of the discussion is to evaluate the knowledge and practical experience you gained during your internship - your evaluator will provide any additional instructions during the discussion."
+    },
+    {
+      "id": "policy_internship_no_exams",
+      "category": "internship",
+      "question": "Do the internship courses (COMM401/CSCI490) have a final exam or quizzes",
+      "answer": "No. You just register the course and follow the internship process to completion - there are no lectures, tutorials, labs, or any type of quizzes/midterms/finals for either internship course. You are evaluated based on the presentation you give at the end (see 'internship_presentation_guidelines')."
+    },
+    {
+      "id": "policy_min_attendance",
+      "category": "academic_policy",
+      "question": "What is the minimum attendance rate / maximum absence rate allowed",
+      "answer": "Attendance in all lectures and labs is mandatory. Every student must maintain a minimum attendance of 75% in each course. Failure to meet this requirement will result in forced withdrawal from the course."
+    },
+    {
+      "id": "policy_withdrawal",
+      "category": "academic_policy",
+      "question": "When can I withdraw from a course and how",
+      "answer": "Withdrawal timing depends on the official academic calendar, but in most cases the window runs from the second week of classes until two weeks after the midterm. You pay the course fees regardless of when you withdraw. Withdrawing marks the course as WP (Withdraw Pass) or WF (Withdraw Fail) depending on whether you were passing or failing at the time of withdrawal (based on your course total before the final exam). In both cases you pay the course fees and can retake the course anytime (paying fees again). The advantage of withdrawing is avoiding an F on your transcript if you feel you're going to fail - it shows as WP or WF instead. To actually submit a withdrawal: open the Gmail used to apply to the university, find the official email with your credentials, and use the Student Portal URL (not Self-Service/Course Registration). Log in and click the Students Portal icon - the landing page shows 3 tiles (Document Requests, Academic Requests, Non-Academic Requests). Click Academic Requests, then choose Course Withdrawal Request - this form is only open during the official Withdrawal period as listed on the NU Calendar, so check that the period is currently active before assuming the form is accessible. Fill in the required fields for the request."
+    },
+    {
+      "id": "policy_academic_clubs",
+      "category": "student_life",
+      "question": "What clubs can help improve academic performance",
+      "answer": "ICPC, IEEE, GDG (Google Developer Groups), and Microsoft-affiliated clubs."
+    },
+    {
+      "id": "policy_financial_aid_special_circumstances",
+      "category": "financial_aid",
+      "question": "Can I get financial aid support for special family circumstances (e.g. divorced parents, chronic illness in the family, other abnormal cases)",
+      "answer": "Yes - you submit your case for review. If accepted, in most cases this results in a 10% discount. (Confirm current terms with Student Services, as specifics can vary by case.)"
+    },
+    {
+      "id": "policy_lost_id",
+      "category": "procedural",
+      "question": "I lost my student ID, how do I get a new one",
+      "answer": "Head to the university library."
+    },
+    {
+      "id": "nu_portal_hub_overview",
+      "category": "portal_navigation",
+      "question": "What is the NU Portal (SharePoint landing page) and what links does it have",
+      "answer": "After logging into the Student Portal (SharePoint-based), the home page shows quick-access tiles to the university's main systems: Moodle (alternate way to access Moodle directly), Email (alternate way to access university Outlook), Power Campus (alternate way to access the Self-Service/Course Registration system - Power Campus and Self-Service refer to the same system), Faculty Portal (restricted to instructors and advisors only, not accessible to students), and Students Portal (leads to Document Requests, Academic Requests, and Non-Academic Requests, as covered separately). The top nav also has My Documents, More Services, Academic Bylaws, and President Office links."
+    },
+    {
+      "id": "howto_moodle_login",
+      "category": "moodle",
+      "question": "How to login to Moodle",
+      "answer": "Visit https://moodle.nu.edu.eg/ (or search 'moodle login nu' in your browser). Log in using the credentials provided in the official university email sent to your Gmail account."
+    },
+    {
+      "id": "moodle_access_notice",
+      "category": "moodle",
+      "question": "Important Moodle access notice for exams and submissions",
+      "answer": "For exams, submissions, attendance, evaluations, and other important activities, always use the Moodle Web Interface (in a browser) rather than the Moodle Mobile App - this helps avoid technical issues. As a general university policy, NU does not support taking exams or quizzes using personal devices or off-campus; any issues that occur on personal devices during these activities cannot be tracked or reported, so this carries real risk by default. However, if your specific instructor explicitly permits or requests a personal device for a quiz/exam (e.g. asking you to bring your own laptop), that instructor-approved exception is fine - the general no-personal-device rule applies unless your instructor says otherwise for that specific activity."
+    },
+    {
+      "id": "moodle_overview",
+      "category": "moodle",
+      "question": "What can I do with Moodle",
+      "answer": "Moodle is the main platform for course materials and academic activity at NU. The homepage shows a personalized greeting. The Dashboard (icon next to Home, top left) shows assignments, online labs, tasks, quizzes and their submission links/deadlines across your courses - very useful, but don't rely on it exclusively, since it doesn't always reveal everything; always double check within the course itself too. The 'My Courses' section (next to Dashboard) lists your enrolled courses, sortable by last accessed or course name, with options to view all courses, past courses, or in-progress courses. Known bug: the 'in progress courses' filter sometimes stops working - if this happens, switch to 'list all courses' to find what you need."
+    },
+    {
+      "id": "moodle_course_materials",
+      "category": "moodle",
+      "question": "How to access course PDFs, online quizzes, assignment submission links, or assignment content",
+      "answer": "On Moodle, select the specific course you want, and inside it you'll find PDFs for lectures, tutorials, quizzes, projects, and other materials/submission links."
+    },
+    {
+      "id": "moodle_grades",
+      "category": "moodle",
+      "question": "How to check grades on Moodle",
+      "answer": "Go to the specific course on Moodle and click the Grades button within that course."
+    },
+    {
+      "id": "moodle_instructor_view_tracking",
+      "category": "moodle",
+      "question": "Can my professor see if I opened the Moodle page without submitting",
+      "answer": "Yes - most instructors have this accessibility/visibility on Moodle, so opening a page or resource without submitting can typically be seen by the instructor."
+    },
+    {
+      "id": "moodle_course_page_structure",
+      "category": "moodle",
+      "question": "What does a typical course page look like inside Moodle, and where do I find specific content",
+      "answer": "Once inside a course, content is organized into collapsible sections (General, Project, Programming Demos, then Week 1 through the final week, plus a Final Exam section at the end). Common layout: 'General' section usually has Announcements and Office Hours (including TA office hours with specific days/times/rooms; some TAs also offer extra slots by appointment, often requesting advance email booking - but exact rules and strictness vary from one TA to another, so it's good practice to follow the stated booking process, though it's not always rigidly enforced). A 'Project' section (if the course has one) typically holds Project Specification, Project Teams, and a Submission link with open/due dates. Weekly sections (Week 1, Week 2, etc.) contain that week's lecture PDFs/PPTs and lab files. Some courses include a 'Programming Demos' section with practical exam demos. The Final Exam section appears at the bottom and may show 'Not available' until the instructor releases it. This structure is fairly consistent across courses, though exact section names and contents vary by instructor - if a student can't find something, check each collapsible section in the left-hand course menu rather than assuming it's missing."
+    },
+    {
+      "id": "moodle_notifications",
+      "category": "moodle",
+      "question": "How do instructors send announcements on Moodle",
+      "answer": "Moodle has a notification icon (top right) that instructors use to send announcements - quiz dates, assignment deadlines, project structure/team formation info, and other updates. Announcements can also come via university Outlook email, so it's important to check both Moodle notifications and Outlook daily to avoid missing anything."
+    },
+    {
+      "id": "moodle_quiz_mechanics",
+      "category": "moodle",
+      "question": "How does taking an online quiz on Moodle work (time limit, pausing, connection drops)",
+      "answer": "The time limit is shown once you start the quiz. You cannot pause a quiz once it has started. If your internet connection drops during the quiz, don't worry - just reconnect as quickly as possible to avoid wasting time. When you get back into the quiz, you'll see a 'Resume attempt' button - click it to continue where you left off."
+    },
+    {
+      "id": "policy_grading_scale",
+      "category": "academic_policy",
+      "question": "What is the full letter-grade to GPA points and percentage grading scale",
+      "answer": "A+ = 4.00 GPA points (97% to 100%, rated Excellent). A = 4.00 (90% to less than 97%, Excellent). A- = 3.70 (85% to less than 90%, Excellent). B+ = 3.30 (80% to less than 85%, Very Good). B = 3.00 (75% to less than 80%, Very Good). B- = 2.70 (70% to less than 75%, Good). C+ = 2.30 (65% to less than 70%, Good). C = 2.00 (62% to less than 65%, Acceptable/Pass). C- = 1.70 (58% to less than 62%). D+ = 1.30 (55% to less than 58%). D = 1.00 (50% to less than 55%). F = 0.00 (less than 50%)."
+    },
+    {
+      "id": "policy_academic_probation",
+      "category": "academic_policy",
+      "question": "What is academic probation/warning, at what GPA does it start, and what restrictions apply",
+      "answer": "A student enters academic probation (warning) when their cumulative GPA falls below 2.00, and stays on probation until the cumulative GPA is raised back to at least 2.00. While on probation: the student receives an official letter explaining their academic status, and cannot register for more than 14 credit hours (half load) in a semester. The student may retake previously passed courses that were graded below C to try to raise the cumulative GPA - the highest grade earned is the one used in the GPA calculation, though all attempts remain visible on the academic record. Since these are PASSED courses being retaken (not failed ones), there is no grade cap on the retake - see the retake-policy FAQ, where the B+ cap applies only to retaking a previously FAILED course. Note: these thresholds are as commonly understood by students and not drawn from an official document - confirm exact figures with your academic advisor or the Registrar's Office."
+    },
+    {
+      "id": "policy_academic_dismissal",
+      "category": "academic_policy",
+      "question": "After how long on academic probation is a student dismissed from the university",
+      "answer": "Reported thresholds: four consecutive regular semesters on academic probation, or a total of eight non-consecutive regular semesters on probation since first enrolling. Whether/how a dismissed student can appeal or apply for readmission isn't confirmed here - a Re-admission Request exists under Academic Requests on the Student Portal, which is likely the relevant path, but check with the Registrar's Office directly. Note: these thresholds are as commonly understood by students, not from an official document - confirm with your academic advisor or the Registrar's Office."
+    },
+    {
+      "id": "policy_makeup_exam",
+      "category": "academic_policy",
+      "question": "If I miss a quiz, midterm, or final exam, is there a makeup exam",
+      "answer": "In most cases, yes - though it depends on the instructor (a minority don't offer one). The course instructor announces and administers the makeup quiz/midterm/final. To request one, you need an official supporting document (an accepted sick leave document or proof of another official personal emergency) and you notify the instructor with it. This is separate from missing the final exam specifically due to sick leave, which instead goes through the Incomplete course request process."
+    },
+    {
+      "id": "policy_exam_quiz_format",
+      "category": "academic_policy",
+      "question": "Are quizzes and final exams online or offline (on campus)",
+      "answer": "It depends on the instructor and the course - both formats happen, in general there can be both on-campus (offline) and online quizzes/exams depending on what the instructor chooses for that course."
+    },
+    {
+      "id": "policy_exam_regrade_appeal",
+      "category": "academic_policy",
+      "question": "Is there an official process to request a regrade or appeal an exam grade",
+      "answer": "No official regrade/appeal process exists for most cases. If you believe there's an issue with your exam grade, your best option is to coordinate directly with the course instructor - email them and explain your case - but there's no guaranteed formal channel for this."
+    },
+    {
+      "id": "policy_exam_schedule_conflict",
+      "category": "academic_policy",
+      "question": "What if two of my final exams are scheduled at the same time",
+      "answer": "This is extremely unlikely to happen in practice. The university provides an official final exam schedule (usually sent by email) that is centrally planned and reviewed specifically to avoid such conflicts, so double-booked final exams are not a common issue."
+    },
+    {
+      "id": "policy_late_drop_after_window",
+      "category": "academic_policy",
+      "question": "Can I drop a course after the standard add/drop window has closed",
+      "answer": "It's very difficult in most cases. You can try contacting your academic advisor, but after the add/drop window (or whatever deadline applies) has passed, you'll typically be advised to withdraw from the course instead of dropping it (see course withdrawal policy), rather than being permitted a late drop."
+    },
+    {
+      "id": "policy_forced_drop_conduct",
+      "category": "academic_policy",
+      "question": "Besides low attendance, are there other reasons a student could be force-dropped or removed from a course",
+      "answer": "Yes - serious conduct issues, such as a conflict with an instructor or a broader disciplinary incident at the university (e.g. a physical altercation), can also result in forced removal. Maintaining good conduct avoids this entirely."
+    },
+    {
+      "id": "policy_max_credit_hours_normal_semester",
+      "category": "academic_policy",
+      "question": "What is the maximum/normal credit hours I can register for in a regular (non-summer) semester",
+      "answer": "19 credit hours is the normal load for a student in good standing. An overload up to 21 credit hours may be possible if your overall GPA is above 3.0. (Students on academic probation are instead capped at 14 credit hours - see the academic probation policy.) Always confirm with your academic advisor, since these limits can change."
+    },
+    {
+      "id": "student_life_recreational_facilities",
+      "category": "student_life",
+      "question": "What recreational/sports facilities does the university provide",
+      "answer": "The university campus includes 2 padel courts, 1 basketball court, 1 gym, and 1 volleyball court."
+    },
+    {
+      "id": "howto_request_transcript",
+      "category": "document_requests",
+      "question": "How do I request an official Transcript",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Document Requests to open the Documents Portal, then click New Document, then choose Transcript from the list, and fill in the required fields for the request. Note: this is for the official document; to just check your grades online without requesting an official copy, use the Self-Service portal's Grades Report instead, which is faster."
+    },
+    {
+      "id": "howto_transcript_processing_time",
+      "category": "document_requests",
+      "question": "How long does an official transcript take to process",
+      "answer": "In most cases, 5-7 working days - but for an accurate answer, ask the Registrar's Office directly after you submit the request form and pay for it, since they can tell you exactly when it will be ready for your specific request."
+    },
+    {
+      "id": "howto_request_enrollment_letter",
+      "category": "document_requests",
+      "question": "How do I request an Enrollment Letter",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Document Requests to open the Documents Portal, then click New Document, then choose Enrollment from the list, and fill in the required fields for the request. For how to pay the associated fee once the request is submitted, see the document request fee payment FAQ (paid via a Fawry Reference Number emailed to you, not online by card)."
+    },
+    {
+      "id": "howto_request_graduation_certificate",
+      "category": "document_requests",
+      "question": "How do I request a Graduation Certificate",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Document Requests to open the Documents Portal, then click New Document, then choose Graduation Certificate from the list, and fill in the required fields for the request."
+    },
+    {
+      "id": "howto_request_completion_of_requirements",
+      "category": "document_requests",
+      "question": "How do I request a Completion of Requirements document",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Document Requests to open the Documents Portal, then click New Document, then choose Completion of Requirements from the list, and fill in the required fields for the request."
+    },
+    {
+      "id": "howto_request_medium_of_instruction",
+      "category": "document_requests",
+      "question": "How do I apply for a Medium of Instruction letter",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Document Requests to open the Documents Portal, then click New Document, then choose Medium of Instruction from the list, and fill in the required fields for the request."
+    },
+    {
+      "id": "howto_request_equivalence",
+      "category": "document_requests",
+      "question": "How do I request an Equivalence document",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Document Requests to open the Documents Portal, then click New Document, then choose Equivalence from the list, and fill in the required fields for the request."
+    },
+    {
+      "id": "howto_request_application_for_graduation",
+      "category": "document_requests",
+      "question": "How do I submit an Application for Graduation",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Document Requests to open the Documents Portal, then click New Document, then choose Application For Graduation from the list, and fill in the required fields for the request."
+    },
+    {
+      "id": "howto_request_readmission",
+      "category": "academic_requests",
+      "question": "How do I submit a Re-admission Request",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Academic Requests, then choose Re-admission Request, and fill in the required fields for the request. If you're unsure whether this applies to your situation (e.g. after a dismissal), confirm with the Registrar's Office first."
+    },
+    {
+      "id": "howto_request_change_of_program",
+      "category": "academic_requests",
+      "question": "How do I submit a Change of Program Request",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Academic Requests, then choose Change of Program Request, and fill in the required fields for the request."
+    },
+    {
+      "id": "howto_request_semester_withdrawal",
+      "category": "academic_requests",
+      "question": "How do I submit a Semester Withdrawal Request (withdrawing from the whole semester, not just one course)",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Academic Requests, then choose Semester Withdrawal Request. This request is only open during the official semester Withdrawal period as listed on the NU Calendar, so check that the period is currently active before assuming the form is accessible. Fill in the required fields for the request. Note: this is different from a single Course Withdrawal Request, which withdraws you from one course rather than the whole semester."
+    },
+    {
+      "id": "howto_request_eas_bylaws_transfer",
+      "category": "academic_requests",
+      "question": "How do I submit an EAS Bylaws Transfer Request",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Academic Requests, then choose EAS Bylaws Transfer Request, and fill in the required fields for the request. Confirm with your academic advisor or the Registrar's Office on eligibility and implications before submitting."
+    },
+    {
+      "id": "howto_request_eas_undergrad_grievance",
+      "category": "academic_requests",
+      "question": "How do I submit an EAS Undergraduate Grievance Request",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Academic Requests, then choose EAS Undergraduate Grievance Request, and fill in the required fields for the request."
+    },
+    {
+      "id": "howto_request_eas_grad_grievance",
+      "category": "academic_requests",
+      "question": "How do I submit an EAS Graduate Grievance Request",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Academic Requests, then choose EAS Graduate Grievance Request, and fill in the required fields for the request."
+    },
+    {
+      "id": "howto_request_eas_adding_minor",
+      "category": "academic_requests",
+      "question": "How do I submit an EAS Adding a Minor Request",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Academic Requests, then choose EAS Adding a Minor Request, and fill in the required fields for the request."
+    },
+    {
+      "id": "howto_request_clearance",
+      "category": "academic_requests",
+      "question": "How do I submit a Clearance Request",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Academic Requests, then choose Clearance Request, and fill in the required fields for the request."
+    },
+    {
+      "id": "howto_request_academic_petition",
+      "category": "academic_requests",
+      "question": "How do I submit an (Academic) Petition",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Academic Requests, then choose Petition, and fill in the required fields for the request. Note: 'Petition' also appears as its own separate option under Non-Academic Requests - this is a genuine duplication in the university portal itself (confirmed), not a data error. If you're unsure which one applies to your specific situation, either check with the Registrar's Office, or simply pick the one that matches the nature of your request (academic matter vs. non-academic/administrative matter)."
+    },
+    {
+      "id": "howto_request_gov_employee_discount",
+      "category": "non_academic_requests",
+      "question": "How do I submit a Government Employee Discount Application",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Non-Academic Requests, then choose Government Employee Discount Application. Forms under Non-Academic Requests are a mix of Microsoft Forms, Laserfiche, and SharePoint links depending on the request type - fill in the required fields for this one."
+    },
+    {
+      "id": "howto_request_nonacademic_petition",
+      "category": "non_academic_requests",
+      "question": "How do I submit a (Non-Academic) Petition",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Non-Academic Requests, then choose Petition. Forms under Non-Academic Requests are a mix of Microsoft Forms, Laserfiche, and SharePoint links depending on the request type. Note: 'Petition' also appears as its own separate option under Academic Requests - this is a genuine duplication in the university portal itself (confirmed), not a data error. If you're unsure which one applies to your specific situation, either check with the Registrar's Office, or simply pick the one that matches the nature of your request (non-academic/administrative matter vs. academic matter)."
+    },
+    {
+      "id": "howto_request_financial_aid_form",
+      "category": "non_academic_requests",
+      "question": "How do I submit a Financial Aid Request form",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Non-Academic Requests, then choose Financial Aid Request. Forms under Non-Academic Requests are a mix of Microsoft Forms, Laserfiche, and SharePoint links depending on the request type. This is the submission form itself - for what qualifies (special family circumstances) and the typical outcome (often a 10% discount if accepted), see the financial aid special-circumstances policy FAQ."
+    },
+    {
+      "id": "howto_request_sick_leave_form",
+      "category": "non_academic_requests",
+      "question": "How do I submit a Sick Leave Request form",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Non-Academic Requests, then choose Sick Leave Request. Forms under Non-Academic Requests are a mix of Microsoft Forms, Laserfiche, and SharePoint links depending on the request type. If this is specifically about missing a final exam due to sick leave, you'll also need to separately apply for an Incomplete course status under Academic Requests - see that FAQ for the full process."
+    },
+    {
+      "id": "howto_request_absence_excuse_form",
+      "category": "non_academic_requests",
+      "question": "How do I submit an Absence Excuse Request form",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Non-Academic Requests, then choose Absence Excuse Request. Forms under Non-Academic Requests are a mix of Microsoft Forms, Laserfiche, and SharePoint links depending on the request type - fill in the required fields for this one."
+    },
+    {
+      "id": "howto_request_internship_form",
+      "category": "non_academic_requests",
+      "question": "How do I submit the Internships Request form under Non-Academic Requests",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Non-Academic Requests, then choose Internships Request. This is used to ask the university to recommend/suggest an internship in your desired field, rather than securing one yourself - most students don't actually use it, since they typically secure their own internship instead (see the internship valid pathways FAQ). It is a separate, optional step from the mandatory Initial Internship Request Form used in the actual internship course process (see the internship process FAQ)."
+    },
+    {
+      "id": "howto_request_parent_visit",
+      "category": "non_academic_requests",
+      "question": "How do I submit a Parent Visit Request form",
+      "answer": "Open the Gmail used to apply to the university and find the official email with your credentials. Use the Student Portal URL (not Self-Service/Course Registration). Log in with the same credentials, then click the Students Portal icon. The landing page shows 3 tiles: Document Requests, Academic Requests, Non-Academic Requests. Click Non-Academic Requests, then choose Parent Visit Request. Forms under Non-Academic Requests are a mix of Microsoft Forms, Laserfiche, and SharePoint links depending on the request type - fill in the required fields for this one."
+    },
+    {
+      "id": "policy_concurrent_prerequisite_registration",
+      "category": "registration",
+      "question": "Can I register for a course while currently taking its prerequisite (concurrently)",
+      "answer": "According to university policy, no - you cannot register for a course while you're still currently taking its prerequisite in the same semester. That said, you can try contacting your academic advisor and requesting an exception. Faculty approval of such exceptions is rare and will usually be refused, but in some rare cases exceptions do happen - it's worth asking your advisor if your specific situation warrants it."
+    },
+    {
+      "id": "policy_csci495_eligibility",
+      "category": "academic_policy",
+      "question": "What are the requirements to register for Senior Project I (CSCI495)",
+      "answer": "There are no other courses listed as prerequisites for CSCI495 (Senior Project I) in the course data. Instead, the requirement is credit-hour based: you must have completed at least 90 credit hours to register for it."
+    },
+    {
+      "id": "policy_capstone_courses_comparison",
+      "category": "academic_policy",
+      "question": "What are the credit hours, prerequisites, and hour requirements for CSCI495, CSCI496, COMM401, and CSCI490 - comparison of Senior Project vs internship courses",
+      "answer": "These are the 4 Capstone-category courses, with their EXACT figures (do not swap or approximate these - use these exact numbers for any of the 4 courses): CSCI495 (Senior Project I) = 2.0 credit hours, no course prerequisites, but requires 90+ completed credit hours to register (a credit-hour ELIGIBILITY threshold - see 'policy_csci495_eligibility'). CSCI496 (Senior Project II) = 2.0 credit hours, prerequisite: CSCI495. COMM401 (internship) = 3.0 credit hours, requires 120+ internship work hours. CSCI490 (internship) = 2.0 credit hours, requires 80+ internship work hours. IMPORTANT - these are 3 DIFFERENT concepts that sound similar but must not be confused: (1) a course's own CREDIT HOURS (how much it counts toward the 135 CH graduation total - e.g. COMM401 is 3.0 CH, CSCI490 is 2.0 CH, they are NOT the same), (2) the internship courses' REQUIRED HOURS (the amount of actual internship work needed - COMM401 needs 120+, CSCI490 needs 80+), and (3) CSCI495's credit-hour ELIGIBILITY requirement (must have ALREADY completed 90+ CH elsewhere in your degree before you can register for CSCI495 - this is unrelated to internship hours and unrelated to CSCI495's own 2.0 credit-hour weight). Saying 'CSCI495 has no required hours' is misleading without clarifying it does still have a 90+ CH eligibility requirement, just not an internship-style work-hour requirement."
+    },
+    {
+      "id": "policy_registration_final_when",
+      "category": "registration",
+      "question": "When is course registration considered final",
+      "answer": "Registration is considered final once your schedule is approved by your academic advisor AND the add/drop time window has closed. Any changes you want to make after that point will affect your academic transcript - for example, withdrawing after that point results in a WP or WF mark (Withdraw Pass/Withdraw Fail) depending on your current grade standing in the course at the time, rather than a clean removal."
+    },
+    {
+      "id": "policy_course_full_no_seats",
+      "category": "registration",
+      "question": "Is there a waitlist system if a course is full - what do I do if all sections of a course are full",
+      "answer": "If a course is full in all sections, you can try contacting your academic advisor - explain that the course's seats are all taken and that you'd like to request an extra seat."
+    },
+    {
+      "id": "policy_senior_project_graduation_requirement",
+      "category": "academic_policy",
+      "question": "Do I need to complete both Senior Project I and Senior Project II to graduate, and are they the same project",
+      "answer": "Yes, you need to complete both CSCI495 (Senior Project I) and CSCI496 (Senior Project II) to graduate - you cannot graduate without finishing both courses. They are NOT two different graduation projects - it's the same single graduation project, simply split across two courses, each course covering different requirement stages/milestones of that one project."
+    },
+    {
+      "id": "policy_senior_project_no_final_exam",
+      "category": "academic_policy",
+      "question": "Does Senior Project I / Senior Project II have a final exam",
+      "answer": "No. You're evaluated by your instructor throughout the semester (e.g. through meetings your instructor organizes with you), and mainly through the final presentation you give at the end of the semester. This applies to both CSCI495 (Senior Project I) and CSCI496 (Senior Project II) - so there are 2 presentations total across the year, one at the end of each course."
+    },
+    {
+      "id": "policy_switch_track_from_general",
+      "category": "academic_policy",
+      "question": "Can I switch from the General CS track to Big Data (or another track)",
+      "answer": "Yes, you can switch tracks. Contact your academic advisor for assistance with the process."
+    },
+    {
+      "id": "howto_check_overall_gpa",
+      "category": "portal_navigation",
+      "question": "How do I check my current overall/cumulative GPA",
+      "answer": "Open the Gmail used to apply to the university and find the official university email with your credentials. Under the User Information section of that email you'll find your login credentials, and under the Student Services section you'll find two portal URLs (Student Portal and Self-Service/Course Registration). Log into the Self-Service/Course Registration portal (PowerCampus Self-Service), then at the top right of the nav bar menu click 'My Profile' - your overall GPA is shown there. Your overall GPA is also shown on the Grades Report page (hover Grades in the top nav, then click Grades Report), alongside your semester-specific GPA broken down per semester - see the Grades Report FAQ for that. Note: this is different from checking individual course grades on Moodle, which only shows per-course grades, not any GPA figure."
+    },
+    {
+      "id": "howto_find_advisor_contact",
+      "category": "portal_navigation",
+      "question": "I'm trying to contact my advisor but can't find her email, how can I find my academic advisor's contact info",
+      "answer": "Open the Gmail used to apply to the university and find the official university email with your credentials. Under the User Information section of that email you'll find your login credentials, and under the Student Services section you'll find two portal URLs (Student Portal and Self-Service/Course Registration). Log into the Self-Service/Course Registration portal (PowerCampus Self-Service), then hover over your name at the top right of the nav bar and select 'My Profile'. There you'll see a 'Contact your advisor' section showing the advisor's name and email."
+    },
+    {
+      "id": "howto_check_grades_per_semester",
+      "category": "portal_navigation",
+      "question": "How do I check my GPA for a specific semester, or my grades per semester / download a transcript copy via the Grades Report",
+      "answer": "Log into the Self-Service/Course Registration portal (PowerCampus Self-Service). After logging in, the top nav bar has 7 sections - hover over Grades, then click Grades Report. There you can view your grades broken down per semester, and this is where your semester-specific GPA is shown (the GPA for that particular semester, as opposed to your overall/cumulative GPA). Your overall/cumulative GPA is also shown on this same Grades Report page, in addition to being available under My Profile. You can also print/download a soft PDF transcript copy from this page."
+    }
+  ]
+}

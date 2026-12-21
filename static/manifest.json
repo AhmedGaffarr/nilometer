@@ -1,0 +1,23 @@
+{
+  "name": "Nilometer",
+  "short_name": "Nilometer",
+  "description": "Know exactly where you stand — registration, policies, prerequisites & your path to graduation, for NU CS students. Independent student project, not affiliated with Nile University.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F1B2D",
+  "icons": [
+    {
+      "src": "/static/nilometer-app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/static/nilometer-app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

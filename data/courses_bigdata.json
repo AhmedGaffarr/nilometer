@@ -1,0 +1,575 @@
+{
+  "track": "Big Data",
+  "notes": "credit_hours sourced from official registrar data where available, corrected per user review. Flowchart codes used throughout as canonical (registrar_alias fields removed per user request).",
+  "courses": [
+    {
+      "code": "MATH100",
+      "name": "Pre-Calculus Mathematics",
+      "prerequisites": [],
+      "credit_hours": 0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH111",
+      "name": "Analytical Geometry & Calculus I",
+      "prerequisites": [],
+      "credit_hours": 4.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH112",
+      "name": "Calculus II",
+      "prerequisites": [
+        "MATH111"
+      ],
+      "credit_hours": 4.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH201",
+      "name": "Probability & Statistics",
+      "prerequisites": [
+        "MATH111"
+      ],
+      "credit_hours": 3.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH211",
+      "name": "Discrete Mathematics",
+      "prerequisites": [
+        "MATH111"
+      ],
+      "credit_hours": 3.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH210",
+      "name": "Calculus III",
+      "prerequisites": [
+        "MATH112"
+      ],
+      "credit_hours": 3.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH203",
+      "name": "Differential Equations",
+      "prerequisites": [
+        "MATH112"
+      ],
+      "credit_hours": 4.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH301",
+      "name": "Linear Algebra",
+      "prerequisites": [
+        "MATH112"
+      ],
+      "credit_hours": 4.0,
+      "category": "Math"
+    },
+    {
+      "code": "CSCI101",
+      "name": "Computer & Information Skills",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI102",
+      "name": "Introduction to Programming",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI205",
+      "name": "Introduction to Computer Systems",
+      "prerequisites": [
+        "CSCI102"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI112",
+      "name": "Intermediate Programming",
+      "prerequisites": [
+        "CSCI102"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI207",
+      "name": "Data Structures & Algorithms",
+      "prerequisites": [
+        "CSCI112"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI208",
+      "name": "Design and Analysis of Algorithms",
+      "prerequisites": [
+        "CSCI207",
+        "MATH211"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI217",
+      "name": "Advanced Computer Programming Concepts",
+      "prerequisites": [
+        "CSCI207"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI463",
+      "name": "Introduction to Computer Networks",
+      "prerequisites": [
+        "CSCI207"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI313",
+      "name": "Software Engineering",
+      "prerequisites": [
+        "CSCI217"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI305",
+      "name": "Database Systems",
+      "prerequisites": [
+        "CSCI217"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI221",
+      "name": "Logic Design",
+      "prerequisites": [
+        "PHYS101C"
+      ],
+      "credit_hours": 4.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI311",
+      "name": "Computer Architecture",
+      "prerequisites": [
+        "CSCI221"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI315",
+      "name": "Operating Systems",
+      "prerequisites": [
+        "CSCI311"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI415",
+      "name": "Compiler Design",
+      "prerequisites": [
+        "CSCI311",
+        "CSCI419"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "PHYS101C",
+      "name": "Physics I",
+      "prerequisites": [],
+      "credit_hours": 4.0,
+      "category": "Science"
+    },
+    {
+      "code": "ECEN101C",
+      "name": "Electric Circuits",
+      "prerequisites": [
+        "PHYS101C"
+      ],
+      "credit_hours": 3.0,
+      "category": "Science"
+    },
+    {
+      "code": "CSCI322",
+      "name": "Data Analysis",
+      "prerequisites": [
+        "MATH201"
+      ],
+      "credit_hours": 3.0,
+      "category": "Big Data Track"
+    },
+    {
+      "code": "CSCI467",
+      "name": "Data Mining Analytics",
+      "prerequisites": [
+        "CSCI305",
+        "CSCI322"
+      ],
+      "credit_hours": 3.0,
+      "category": "Big Data Track"
+    },
+    {
+      "code": "CSCI417",
+      "name": "Machine Intelligence",
+      "prerequisites": [
+        "CSCI208"
+      ],
+      "credit_hours": 3.0,
+      "category": "Big Data Track"
+    },
+    {
+      "code": "CSCI461",
+      "name": "Introduction to Big Data",
+      "prerequisites": [
+        "CSCI208",
+        "CSCI322"
+      ],
+      "credit_hours": 3.0,
+      "category": "Big Data Track"
+    },
+    {
+      "code": "CSCI419",
+      "name": "Theory of Computing",
+      "prerequisites": [
+        "CSCI208"
+      ],
+      "credit_hours": 3.0,
+      "category": "Big Data Track"
+    },
+    {
+      "code": "CSCI462",
+      "name": "Computational Intelligence",
+      "prerequisites": [
+        "CSCI417"
+      ],
+      "credit_hours": 3.0,
+      "category": "Big Data Track"
+    },
+    {
+      "code": "CSCI464",
+      "name": "Numerical Methods & Math Precision",
+      "prerequisites": [
+        "CSCI208"
+      ],
+      "credit_hours": 2.0,
+      "category": "Big Data Track"
+    },
+    {
+      "code": "CSCI469",
+      "name": "Selected Topics in Big Data-Data Science",
+      "prerequisites": [
+        "CSCI461"
+      ],
+      "credit_hours": 3.0,
+      "category": "Big Data Track"
+    },
+    {
+      "code": "CSCI465",
+      "name": "Introduction to Parallel Computing",
+      "prerequisites": [
+        "CSCI419"
+      ],
+      "credit_hours": 3.0,
+      "category": "Big Data Track"
+    },
+    {
+      "code": "ELECTIVE_TECH",
+      "name": "Elective course (choose one from CS Selectives list)",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "Big Data Track",
+      "options": [
+        "CSCI451",
+        "CSCI452",
+        "CSCI455",
+        "CSCI456",
+        "CSCI457",
+        "CSCI458",
+        "CSCI462",
+        "CSCI464",
+        "CSCI465",
+        "CSCI469",
+        "CSCI471",
+        "CSCI472",
+        "CSCI475",
+        "CSCI479"
+      ]
+    },
+    {
+      "code": "CSCI495",
+      "name": "Senior Project I",
+      "prerequisites": [],
+      "credit_hours": 2.0,
+      "category": "Capstone"
+    },
+    {
+      "code": "CSCI496",
+      "name": "Senior Project II",
+      "prerequisites": [
+        "CSCI495"
+      ],
+      "credit_hours": 2.0,
+      "category": "Capstone"
+    },
+    {
+      "code": "COMM401",
+      "name": "Internship and Service Learning",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "Capstone"
+    },
+    {
+      "code": "CSCI490",
+      "name": "Industrial/Research Training",
+      "prerequisites": [],
+      "credit_hours": 2.0,
+      "category": "Capstone"
+    },
+    {
+      "code": "ENGL101",
+      "name": "English I",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "ENGL102",
+      "name": "English II",
+      "prerequisites": [
+        "ENGL101"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "ENGL201",
+      "name": "Writing Skills",
+      "prerequisites": [
+        "ENGL102"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "ENGL202",
+      "name": "Communication & Presentation Skills",
+      "prerequisites": [
+        "ENGL201"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "HUMA101",
+      "name": "Introduction to Logic and Critical Thinking",
+      "prerequisites": [],
+      "credit_hours": 2.0,
+      "category": "General Education",
+      "required": true
+    },
+    {
+      "code": "HUMA102",
+      "name": "Introduction to Ethics",
+      "prerequisites": [],
+      "credit_hours": 1.0,
+      "category": "General Education",
+      "required": true,
+      "notes": "No hard prerequisite, but preferable to take HUMA102 before HUMA101 per suggested academic plan sequencing."
+    },
+    {
+      "code": "HUMA103",
+      "name": "Selected Topics in Humanities and Arts",
+      "prerequisites": [
+        "HUMA102"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "SSCI101",
+      "name": "Selected Topics in Egyptian & Arab Heritage",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "SSCI102",
+      "name": "Selected Topics in World Cultures & Diversity",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "SSCI103",
+      "name": "Selected Topics in Social Sciences",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "SSCI301",
+      "name": "Project Management",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "NSCI102",
+      "name": "Selected Topics in Environmental Science",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education",
+      "required": true
+    },
+    {
+      "code": "ARTS201",
+      "name": "Introduction to Photography",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "ARTS205",
+      "name": "Music Theory",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "PSYC201",
+      "name": "Introduction to Psychology",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "SSCI_CHOICE",
+      "name": "Choose 2 SSCI courses",
+      "prerequisites": [],
+      "credit_hours": 6.0,
+      "category": "General Education",
+      "options": [
+        "SSCI101",
+        "SSCI102",
+        "SSCI103",
+        "SSCI301",
+        "SSCI105"
+      ]
+    },
+    {
+      "code": "ARTS_CHOICE",
+      "name": "Choose 1 Arts course",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education",
+      "options": [
+        "ARTS201",
+        "ARTS205"
+      ]
+    },
+    {
+      "code": "PSYC_OR_HUMA103_CHOICE",
+      "name": "Choose PSYC201 or HUMA103",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education",
+      "options": [
+        "PSYC201",
+        "HUMA103"
+      ]
+    },
+    {
+      "code": "FREE_GENED_ELECTIVE",
+      "name": "Free elective from any Gen-Ed course (HUMA/SSCI/NSCI/ARTS/PSYC)",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education",
+      "options": [
+        "HUMA103",
+        "SSCI101",
+        "SSCI102",
+        "SSCI103",
+        "SSCI301",
+        "NSCI102",
+        "ARTS201",
+        "ARTS205",
+        "PSYC201",
+        "CHIN101",
+        "DEUT101",
+        "SPAN101",
+        "SSCI105"
+      ]
+    },
+    {
+      "code": "CHIN101",
+      "name": "Introduction to Chinese Language",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "DEUT101",
+      "name": "Introduction to German Language",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "SPAN101",
+      "name": "Introduction to Spanish Language",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "ENGL001",
+      "name": "Intensive English",
+      "prerequisites": [],
+      "credit_hours": 0.0,
+      "category": "General Education",
+      "notes": "Required before ENGL101 only for students placed at CEFR B1 on the English placement test (half load semester). Does not apply to B2/C1/C2 placements."
+    },
+    {
+      "code": "SSCI105",
+      "name": "Selected Topics in Social Sciences-Project Management",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    }
+  ],
+  "graduation_requirements": {
+    "total_credit_hours": 135,
+    "minimum_gpa": 2.0,
+    "note": "Total is 135 CH regardless of English placement test result.",
+    "breakdown": {
+      "math_and_cs_core": 90,
+      "technical_elective": 3,
+      "senior_project_1_and_2": 4,
+      "internships_comm401_csci490": 5,
+      "english": 12,
+      "gened_electives_huma_ssci_nsci_arts_psyc": 21
+    }
+  },
+  "v1_scope_note": "Primary supported track for v1 - fully confirmed."
+}

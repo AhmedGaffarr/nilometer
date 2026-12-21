@@ -1,0 +1,500 @@
+{
+  "track": "General",
+  "notes": "Shares Math/CS Core/Science/Capstone/General Education backbone with other tracks. All elective pool prerequisites and credit hours confirmed by user.",
+  "courses": [
+    {
+      "code": "MATH100",
+      "name": "Pre-Calculus Mathematics",
+      "prerequisites": [],
+      "credit_hours": 0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH111",
+      "name": "Analytical Geometry & Calculus I",
+      "prerequisites": [],
+      "credit_hours": 4.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH112",
+      "name": "Calculus II",
+      "prerequisites": [
+        "MATH111"
+      ],
+      "credit_hours": 4.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH201",
+      "name": "Probability & Statistics",
+      "prerequisites": [
+        "MATH111"
+      ],
+      "credit_hours": 3.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH211",
+      "name": "Discrete Mathematics",
+      "prerequisites": [
+        "MATH111"
+      ],
+      "credit_hours": 3.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH210",
+      "name": "Calculus III",
+      "prerequisites": [
+        "MATH112"
+      ],
+      "credit_hours": 3.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH203",
+      "name": "Differential Equations",
+      "prerequisites": [
+        "MATH112"
+      ],
+      "credit_hours": 4.0,
+      "category": "Math"
+    },
+    {
+      "code": "MATH301",
+      "name": "Linear Algebra",
+      "prerequisites": [
+        "MATH112"
+      ],
+      "credit_hours": 4.0,
+      "category": "Math"
+    },
+    {
+      "code": "CSCI101",
+      "name": "Computer & Information Skills",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI102",
+      "name": "Introduction to Programming",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI205",
+      "name": "Introduction to Computer Systems",
+      "prerequisites": [
+        "CSCI102"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI112",
+      "name": "Intermediate Programming",
+      "prerequisites": [
+        "CSCI102"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI207",
+      "name": "Data Structures & Algorithms",
+      "prerequisites": [
+        "CSCI112"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI208",
+      "name": "Design and Analysis of Algorithms",
+      "prerequisites": [
+        "CSCI207",
+        "MATH211"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI217",
+      "name": "Advanced Computer Programming Concepts",
+      "prerequisites": [
+        "CSCI207"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI463",
+      "name": "Introduction to Computer Networks",
+      "prerequisites": [
+        "CSCI207"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI313",
+      "name": "Software Engineering",
+      "prerequisites": [
+        "CSCI217"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI305",
+      "name": "Database Systems",
+      "prerequisites": [
+        "CSCI217"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI221",
+      "name": "Logic Design",
+      "prerequisites": [
+        "PHYS101C"
+      ],
+      "credit_hours": 4.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI311",
+      "name": "Computer Architecture",
+      "prerequisites": [
+        "CSCI221"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI315",
+      "name": "Operating Systems",
+      "prerequisites": [
+        "CSCI311"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "CSCI415",
+      "name": "Compiler Design",
+      "prerequisites": [
+        "CSCI311",
+        "CSCI419"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    },
+    {
+      "code": "PHYS101C",
+      "name": "Physics I",
+      "prerequisites": [],
+      "credit_hours": 4.0,
+      "category": "Science"
+    },
+    {
+      "code": "ECEN101C",
+      "name": "Electric Circuits",
+      "prerequisites": [
+        "PHYS101C"
+      ],
+      "credit_hours": 3.0,
+      "category": "Science"
+    },
+    {
+      "code": "CSCI495",
+      "name": "Senior Project I",
+      "prerequisites": [],
+      "credit_hours": 2.0,
+      "category": "Capstone"
+    },
+    {
+      "code": "CSCI496",
+      "name": "Senior Project II",
+      "prerequisites": [
+        "CSCI495"
+      ],
+      "credit_hours": 2.0,
+      "category": "Capstone"
+    },
+    {
+      "code": "COMM401",
+      "name": "Internship and Service Learning",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "Capstone"
+    },
+    {
+      "code": "CSCI490",
+      "name": "Industrial/Research Training",
+      "prerequisites": [],
+      "credit_hours": 2.0,
+      "category": "Capstone"
+    },
+    {
+      "code": "ENGL101",
+      "name": "English I",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "ENGL102",
+      "name": "English II",
+      "prerequisites": [
+        "ENGL101"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "ENGL201",
+      "name": "Writing Skills",
+      "prerequisites": [
+        "ENGL102"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "ENGL202",
+      "name": "Communication & Presentation Skills",
+      "prerequisites": [
+        "ENGL201"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "HUMA101",
+      "name": "Introduction to Logic and Critical Thinking",
+      "prerequisites": [],
+      "credit_hours": 2.0,
+      "category": "General Education"
+    },
+    {
+      "code": "HUMA102",
+      "name": "Introduction to Ethics",
+      "prerequisites": [
+        "HUMA101"
+      ],
+      "credit_hours": 1.0,
+      "category": "General Education"
+    },
+    {
+      "code": "HUMA103",
+      "name": "Selected Topics in Humanities and Arts",
+      "prerequisites": [
+        "HUMA102"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "SSCI101",
+      "name": "Selected Topics in Egyptian & Arab Heritage",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "SSCI102",
+      "name": "Selected Topics in World Cultures & Diversity",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "SSCI301",
+      "name": "Project Management",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "NSCI102",
+      "name": "Selected Topics in Natural Sciences",
+      "prerequisites": [],
+      "credit_hours": 3.0,
+      "category": "General Education"
+    },
+    {
+      "code": "NSCI_SSCI_HUMA_ELECTIVE",
+      "name": "NSCI / SSCI / HUMA elective",
+      "prerequisites": [],
+      "credit_hours": null,
+      "category": "General Education",
+      "note": "This is a placeholder representing a student's choice among NSCI/SSCI/HUMA elective courses, not a fixed course itself - credit_hours depends on whichever specific elective is chosen (most such electives in this file are 3.0 CH)."
+    },
+    {
+      "code": "CSCI467",
+      "name": "Data Mining Analytics",
+      "prerequisites": [
+        "CSCI305",
+        "CSCI322"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI461",
+      "name": "Introduction to Big Data",
+      "prerequisites": [
+        "CSCI208",
+        "CSCI322"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI464",
+      "name": "Numerical Methods & Math Precision",
+      "prerequisites": [
+        "CSCI208"
+      ],
+      "credit_hours": 2.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI462",
+      "name": "Computational Intelligence",
+      "prerequisites": [
+        "CSCI417"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI465",
+      "name": "Introduction to Parallel Computing",
+      "prerequisites": [
+        "CSCI419"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI451",
+      "name": "Digital Image Processing",
+      "prerequisites": [
+        "CSCI208"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI452",
+      "name": "3D Computer Graphics Visualization",
+      "prerequisites": [
+        "CSCI451"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI455",
+      "name": "Computer Vision Systems",
+      "prerequisites": [
+        "CSCI452"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI456",
+      "name": "Interactive Multimedia Systems",
+      "prerequisites": [
+        "CSCI452"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI457",
+      "name": "Mixed Augmented Reality",
+      "prerequisites": [
+        "CSCI452"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI458",
+      "name": "Serious Computer Games",
+      "prerequisites": [
+        "CSCI452"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI472",
+      "name": "Signal Processing",
+      "prerequisites": [
+        "CSCI208"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "BMD301",
+      "name": "Introduction to Bioinformatics",
+      "prerequisites": [
+        "CSCI208"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "CSCI475",
+      "name": "Embedded Real-Time Systems",
+      "prerequisites": [
+        "CSCI315"
+      ],
+      "credit_hours": 3.0,
+      "category": "General Track Elective Pool"
+    },
+    {
+      "code": "ELECTIVE_GENERAL",
+      "name": "Elective courses (choose 3 from General Elective Pool)",
+      "prerequisites": [],
+      "credit_hours": 9.0,
+      "category": "General Track Elective Pool",
+      "options": [
+        "CSCI467",
+        "CSCI461",
+        "CSCI464",
+        "CSCI462",
+        "CSCI451",
+        "CSCI452",
+        "CSCI455",
+        "CSCI456",
+        "CSCI457",
+        "CSCI458",
+        "CSCI472",
+        "BMD301",
+        "CSCI465",
+        "CSCI475"
+      ]
+    },
+    {
+      "code": "CSCI322",
+      "name": "Data Analysis",
+      "prerequisites": [
+        "MATH201"
+      ],
+      "credit_hours": 3.0,
+      "category": "CS Core"
+    }
+  ],
+  "v1_scope_note": "Included but INCOMPLETE (total credit breakdown and a few elective credit hours unconfirmed) - should be clearly flagged as less reliable than Big Data/Multimedia when the bot is released."
+}

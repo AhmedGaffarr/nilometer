@@ -1,0 +1,15 @@
+.env
+.env.example
+venv/
+__pycache__/
+*.pyc
+nile_bot_logs.db
+.git/
+.gitignore
+gitignore
+src/test_app.py
+src/test_query.py
+src/ingest.py
+src/fake_embeddings.py
+HANDOFF_NOTES.md
+README.md
