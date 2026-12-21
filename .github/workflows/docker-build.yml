@@ -19,14 +19,30 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v5
 
-      - name: Build Docker image
-        run: docker build -t nile-rag-bot:latest .
+      - name: Build validation image
+        run: docker build --target base -t nile-rag-bot:test .
 
       - name: Validate Python dependencies
-        run: docker run --rm nile-rag-bot:latest pip check
+        run: docker run --rm nile-rag-bot:test pip check
 
       - name: Test ChromaDB ingestion
-        run: docker run --rm nile-rag-bot:latest python ingest.py --dry-run
+        run: docker run --rm nile-rag-bot:test python ingest.py --dry-run
+
+      - name: Build production image
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          DOCKER_BUILDKIT: 1
+        run: |
+          docker build \
+            --target production \
+            --secret id=openai_api_key,env=OPENAI_API_KEY \
+            -t nile-rag-bot:latest .
+
+      - name: Validate production ChromaDB
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          docker run --rm nile-rag-bot:latest python -c "import chromadb; c = chromadb.PersistentClient(path='/app/chroma_db').get_collection('nile_cs_bot'); print('Stored chunks:', c.count()); assert c.count() > 0"
 
       - name: Login to GitHub Container Registry
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

@@ -32,7 +32,7 @@ from slowapi import Limiter
 from slowapi.util import get_remote_address
 from slowapi.errors import RateLimitExceeded
 
-from retrieval import retrieve_context, reset_collection_cache
+from retrieval import retrieve_context
 from logger import init_db, log_conversation, set_feedback
 
 load_dotenv()
@@ -429,17 +429,6 @@ def feedback(request: FeedbackRequest):
     if not updated:
         raise HTTPException(status_code=404, detail="conversation_id not found")
     return {"status": "ok"}
-
-
-@app.post("/admin/reload")
-def reload_collection():
-    """
-    Call this after re-running ingest.py while the server is already
-    running, so the next request picks up the freshly rebuilt collection
-    instead of a stale cached connection.
-    """
-    reset_collection_cache()
-    return {"status": "collection cache cleared, will reconnect on next request"}
 
 
 @app.get("/health")
